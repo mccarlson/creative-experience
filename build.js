@@ -59,5 +59,20 @@ fs.writeFileSync(path.join(__dirname, 'day.js'),
   '// Built from minutes/*.txt by build.js. [place, who, text], one row per minute, 1,500 of them.\n' +
   'window.DAY=[\n' + rows.map(r => JSON.stringify(r)).join(',\n') + '\n];\n' +
   'window.GAVE=' + JSON.stringify(gave) + ';\nwindow.FOUND=' + JSON.stringify(found) + ';\n');
+
+// ---- lives/: the years, the people, the rooms, and what comes through the door
+const read = f => fs.readFileSync(path.join(__dirname, 'lives', f), 'utf8'), bad = m => { console.error('  ERROR', m); process.exitCode = 1; };
+const chunks = t => ('\n' + t.trim()).split(/\n# /).slice(1).map(c => { const i = c.indexOf('\n'); return [c.slice(0, i).split('|').map(x => x.trim()), curl(c.slice(i + 1).trim())]; });
+const years = chunks([1, 2, 3, 4].map(n => read(`years-${n}.txt`)).join('\n')).map(([[y, m, at, place, cast, flags = '', extra = ''], t]) => { const [h, mi] = at.split(':'); return { y: +y, m: +m, c: +h * 60 + +mi, place, cast: cast ? cast.split(/\s+/) : [], flags: flags.split(/\s+/).filter(Boolean), extra, t }; });
+years.slice(0, 91).forEach((r, i) => { if (r.y !== 1935 + i) bad(`expected ${1935 + i}, found ${r.y}`); });
+if (years.length !== 94) bad(`${years.length} years`);
+for (const r of years) if (r.place !== 'none' && !PLACES[r.place]) bad(`${r.y} no such place ${r.place}`);
+const people = {}; for (const [[w], t] of chunks(read('people.txt'))) { const m = t.match(/^Life\n([\s\S]+)\nMine\n([\s\S]+)\nVoice\n([\s\S]+)$/); if (!PEOPLE[w] || !m) bad(`people.txt: ${w}`); else people[w] = { life: m[1].trim(), mine: m[2].trim(), voice: m[3].trim() }; }
+if (Object.keys(people).length !== 16) bad('somebody has no life');
+const rooms = {}; for (const [[w, name], t] of chunks(read('rooms.txt'))) rooms[w] = { name: curl(name), things: t.split('\n').filter(Boolean).map(l => { const [key, label, y, ...x] = l.split(' | '), [id, before] = key.split('@'); const [yy, second] = y.split('-'); const at = years.findIndex(r => r.y === +yy) + (second ? 1 : 0); if (at < 0) bad(`rooms.txt: ${id} ${y}`); return { id, label, at, t: x.join(' | '), ...(before ? { before: +before } : {}) }; }) };
+const mat = {}; for (const [[k, from], t] of chunks(read('mat.txt'))) mat[k] = { from, t };
+fs.writeFileSync(path.join(__dirname, 'lives.js'), '// Built from lives/*.txt by build.js.\nwindow.LIVES={\n"years":[\n' + years.map(r => JSON.stringify(r)).join(',\n') + '\n],\n"people":{\n' + Object.entries(people).map(([k, v]) => `"${k}":${JSON.stringify(v)}`).join(',\n') + '\n},\n"rooms":' + JSON.stringify(rooms) + ',\n"mat":{\n' + Object.entries(mat).map(([k, v]) => `"${k}":${JSON.stringify(v)}`).join(',\n') + '\n}};\n');
+const lw = fs.readdirSync(path.join(__dirname, 'lives')).reduce((n, f) => n + read(f).split(/\s+/).length, 0);
+console.log(`${years.length} years, ${Object.keys(people).length} lives, ${lw} words.`);
 const words = rows.reduce((a, r) => a + r[2].split(/\s+/).length, 0);
 console.log(`${rows.length} minutes, ${words} words, ring of ${n}. The town holds together.`);
