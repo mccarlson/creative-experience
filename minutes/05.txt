@@ -1,0 +1,60 @@
+00 T.CH Five o'clock. The clock strikes into the fog and the fog hands it on, in a lower voice.
+01 IM.BK Imre opens the bakery's back door to let the heat out, and the fog gets up off the step and comes in to see what he's made.
+02 WA.FH Walter has shaved so well he's had to sit down. He pats his own cheek. "Next," he says.
+03 T.RV You can't see the river at all. You can hear it, though, going over its stones like somebody going over an argument.
+04 GI.RS Gideon's asleep on the studio couch with a paper ribbon all round him on the walls, like a present someone's part-way through wrapping.
+05 HA.T2 Hana changes Ines by the light of the fridge, for reasons which made sense when she started.
+06 T.QY A buoy bell out in the fog says "dong", and then thinks about it, and says "dong".
+07 T.TR The paper boy's fourteen. His round takes in all of Tanner's Row, and he believes that he's the only person alive. He sings.
+08 JU.FH June starts on the breakfast trays. Mrs. Petrie has marmalade. Mr. Osei has marmalade but must be told it's for the crew.
+09 T.T3 A newspaper lands on Mabel's mat. She's asleep, but she'll know what time it came.
+10 T.FE On the ferry's bow there's one bead of white enamel that ran, and dried, just under the C. The painter's own mother wouldn't notice. The painter will.
+11 CO.VI Constance is sleeping flat on her back, hands folded on her chest, exactly like a tomb she's fond of in the north aisle.
+12 IN.T2 Ines sees the fridge open for the first time. So that's where they keep the light.
+13 T.CF Fog rolls down the chip shop's chimney, finds out what's been cooked there, and rolls out again a changed fog.
+14 PE.HW Percy wakes and thinks, "I must tell Lorna the lectern's fixed." Then he lies there while it all comes in again, like it does.
+15 PE.HW He tells her anyway.
+16 T.LA A baby's cardigan is going round in the laundrette's window, or its reflection is, or there's no one there and it was the moth.
+17 IM.BK Imre's got forty rolls on the racks and flour to the elbows, and is singing something with a lot of verses, all of them about a horse.
+18 T.AL Fog lies on the allotments in rows, like something that's been planted.
+19 RO.T1 Roz has turned over once. The boots have come off at last. One of them's in the bed.
+20 OD.QC Ten minutes before the alarm, Odile opens her eyes. She likes to be there when it goes off, so it doesn't get above itself.
+21 T.SQ In fog, the square is any size you like. The paper boy takes a bow by the statue.
+22 WA.FH Walter lays his table: jigsaw, pen, spoon. He does it by touch, to keep his hand in.
+23 HR.RV The heron walks four steps upstream. In the fog, it's just a change of mind.
+24 T.BY Fog drips from the masts in the boatyard at different speeds. It's nearly a tune, and every so often it's a better one than that.
+25 JU.FH "You look like someone who's had forty winks," the breakfast cook tells June. "I never," says June, and thinks about the blanket.
+26 T.LB The library's boiler wakes up in the basement with a groan, like a man remembering that he owns a library's boiler.
+27 LE.CF Leo has a paramedic's dream: he gets there in time. That's all that happens. He keeps getting there in time.
+28 T.TR In the fog the flickering streetlight looks like someone trying to get through on a bad line.
+29 OD.QC Odile's alarm goes off. "I know," she tells it.
+30 T.CH Half past five by the tower, and by the vicarage, the bakery and all eleven clocks at the Castellans', which I'd guess is a record.
+31 HA.T2! Hana goes to put the nappies out and there's a bundle on the back step. All their washing, folded, dry as toast. She counts the socks. There'd been one missing since the first week. There isn't now.
+32 HA.T2 Hana holds the tenth sock up against its partner. It's a shade bluer, and the stitches are a bit bigger, as though made by large careful hands. She has a sit-down on the step in the fog.
+33 HA.T2 She thinks it was Fitz. She decides not to say so, because he'd only deny it.
+34 T.RV Two seals pass a sigh along the sandbar.
+35 OD.QC Odile fries one egg. It's a rule of hers never to take charge of a vessel on an empty stomach, even one that can only go to the other side.
+36 SU.LA Sunny is up on one elbow writing on the back of his hand. He'd kept hold of the word. It was "gather".
+37 T.CF The chip shop's sign has a letter out. At night it says FISH & HIPS. Sales aren't affected.
+38 IM.BK The boy with the papers gets a roll, too hot to hold, and has to juggle it all down the hill, and is no longer the only person alive.
+39 JU.FH June can't find her pen. It's behind her ear. It's been a long night, or short. She's not clear how many hours were in it.
+40 T.QC It's a small kitchen. The kettle, the egg, the radio and the woman all have to take turns.
+41 OD.QC There's nothing on the radio but hum. Odile leaves it on. She enjoys a hum.
+42 T.HW There are nine clocks for sale in the hardware shop. They all say different times, so that customers can hear them all tick.
+43 WA.FH Walter's got the edge of the cloud. He won't be told it's the edge of the harbour wall.
+44 T.T1 A clock on Bea's wall ticks over a girl, and a cat, and a list called WHERE HE IS NOT, with the cat lying on it.
+45 T.FL On the far bank a cow makes a remark.
+46 FI.T2 Fitz feels a small cold foot in his ear, and there's his daughter, being held up to him like evidence.
+47 HA.T2 "Thank you for the washing," Hana doesn't say. "What?" says Fitz. "Nothing," says Hana, and kisses him on the eyebrow. He's delighted and has no idea why.
+48 T.SQ A dog is out walking a man round the square. The man's name's Aldous, and he's still asleep in all the ways that count.
+49 OD.QC Odile puts on the big coat, the second hat, the gloves with no fingers and the gloves that go over those.
+50 T.CH A pigeon on the tower sits between the X and the I, and slightly alters the time.
+51 IM.BK Imre lines up the loaves in the window by height, takes a step back, and swaps two that nobody else would have.
+52 JU.FH Room six, room seven, room nine. June opens each set of curtains on the same white nothing. "Bit of mist," she says, every time.
+53 NK.BY Nkechi's still asleep. A gull has been standing on the skylight since twenty to six, unable to believe it.
+54 T.RV There's hardly any river left. What there is keeps to the middle and talks quietly.
+55 OD.QC Odile looks at the biscuit tin and at the corner of the letter that sticks out from beneath it. "After," she says to it.
+56 T.AL The robin comes down out of the hedge on to bed nine, and can't believe its luck. It stands there on all that fresh dark earth like a man in a new kitchen.
+57 T.TR Behind the fog, somewhere, somebody is scraping a windscreen, and somebody else is lying in bed being glad it isn't them.
+58 SU.LA Sunny goes back to sleep with a word on the back of his hand. It will wash off, but it's in the pillowcase now as well.
+59 OD.QC Odile steps out and shuts the cottage door, and the fog closes over the place where she was.

@@ -1,0 +1,60 @@
+00 T.CH Eight o'clock, and the tower's in full sun, and everything below the vicarage is still in milk.
+01 SU.LA On Sundays at eight, Sunny goes through the lost property. He finds it soothing. It's a crowd where nobody wants anything.
+02 T.LA Lost property, this week: one glove (left), one umbrella (dead), a swimming certificate, a tie with ducks. And something that wasn't there yesterday.
+03 CO.CH Constance unlocks the church. She has the odd sense that somebody's been in and been kind to it.
+04 OD.FE A woman crossing with a pram looks at the ferry's name for the whole trip. "I always thought it was PAT," she says. She seems to be having to revise quite a lot.
+05 T.BK At the bakery there are eleven poppy seed rolls left, and fourteen people doing sums.
+06 HA.T2 Hana sits Ines up on the sofa between two cushions, where she looks like a very small judge.
+07 IN.T2 Court is in session. Ines finds against the lamp.
+08 PE.HW Percy has his egg sandwich, wrapped, in his jacket pocket. It's for eleven. It'll be gone by ten.
+09 MA.AL The path to the allotments has forty paces of steep to it. Mabel takes it in fours, and glares at a different vegetable between each.
+10 SU.LA Sunny picks out the glove, the umbrella, the tie. He picks out a small grey book with a cloth spine. Someone will be missing that, he thinks.
+11 SU.LA There's a number on the spine, as in a library. 821. That's poetry. And then, under it, RAO.
+12 SU.LA! He opens it. "The dryer door is a porthole." He turns the page. "Lost: one evening, blue." They're all there, two years of them, off the corkboard, printed, sewn. On the front it says Service Wash, and beneath that it says Sunil Rao.
+13 SU.LA Sunny looks at the noticeboard. He looks at the door. There's nobody there at all. He's got his hand on the machine as though it were moving.
+14 T.LA He never signed one. Not one. He thinks about that. He thinks about who'd know.
+15 MA.AL Mabel comes round the end of the runner beans, all set to be reproachful.
+16 T.AL The robin looks up from the middle of bed nine with something in his beak, and has the grace to look a bit caught.
+17 MA.AL Mabel stands with her stick, and looks at bed eight, and looks at bed ten, and works out by elimination that this is hers.
+18 LE.CF In the box room over the chip shop, Leo sleeps through his first alarm. He's set four. They know him.
+19 T.TR The sun reaches the top windows of Tanner's Row. The bottom windows will get a turn at nine.
+20 MA.AL! It's been dug. All of it, end to end, a spade and a half deep, and the couch grass lifted and laid along the edge to dry. Mabel Achterberg opens her mouth, and nothing whatever comes out.
+21 MA.AL It comes back. "Who's been in my BED?" she says, to the whole hillside, and two men by the water butt decide that it's time to go home.
+22 MA.AL Mabel measures the trench depth against her stick. It's good. That's what's so suspicious.
+23 T.SQ The fog lets go of the square at last. It's left everything damp and looking a bit more expensive.
+24 SU.LA Sunny sits on dryer three, reading his own book. He keeps going back to see if it's still by him.
+25 FI.TR Fitz has got a boiler to see to at Fennel House, and he's late, and his back has been stolen. He lowers himself towards the van like somebody docking.
+26 T.FL A train comes in on the far bank. One person gets off, and looks about for the town. "Over there," says the cow, more or less.
+27 IM.BK Imre sells the last poppy seed roll at 8:27. Usually there are nine over and he gives them to a fox.
+28 T.BK "Tomorrow?" say the people who came too late. "Tomorrow," says Imre, and is astonished to find himself looking forward to it.
+29 BE.T1 "Mum's asleep," says Bea to the cat. "So we're going to do this quietly." She gets out the magnifying glass.
+30 FI.TR! Fitz turns the key. The van starts. It always starts. He puts it in gear and thinks about boilers.
+31 T.TR And that's all that happened there. He drives off, with the heater on, in a van that by rights should be sitting dead in the lane, and I'm the only one who saw it.
+32 NK.BY Nkechi has found that you can clean enamel off your fingers with turps, and that if you don't, you can keep looking at it.
+33 T.QY On the quay the frost is going, but it's hanging on in the shadow of the bench, in the exact shape of the bench.
+34 MA.AL Mabel finds a footprint. It's a size ten, or eleven. She lays her stick next to it, and notches the stick.
+35 WA.FH Walter has written "Dear Mrs. Achterberg". He used to deliver to a man who took nine drafts to cancel his milk. He sees now how that could happen.
+36 T.RV The tide's an hour or two into its climb, and coming up the channel with twigs in its mouth.
+37 OD.FE Odile's third passenger in a row has said it looks nice. She's run out of things to say back. She's started saying "It does".
+38 JU.LB June's asleep with the curtains drawn, over a library, under a blanket that isn't as good as the good one.
+39 HA.T2 Hana puts on real trousers. It's a statement.
+40 CO.CH Constance puts out the hymn numbers. She's short of a seven, so she uses an upside-down L from the Harvest display. It's been noticed. It's become a tradition.
+41 MA.AL Mabel plants the first clove of garlic. She does it as though somebody might be about to try and stop her.
+42 T.HW A cassette lies on a doormat, in a stripe of sun, with someone's name on it. Dust goes up and down through the stripe. An hour and eight minutes to go.
+43 T.CF In the yard behind the chip shop, there's a jacket hung on the line in the frost with its arms out, like somebody being searched.
+44 BE.T1 Bea finds a paint flake in the cat's fur: green. And a splinter of tarred wood. She puts them into two envelopes and labels them. She's going to be terrifying one day.
+45 FI.FH "It's making a noise," they tell Fitz at Fennel House. The boiler makes it for him. "Ah," says Fitz. He knows that noise. He makes it himself now, getting out of chairs.
+46 TO.T4 Tove has egg and soldiers, and a book propped open with the pepper. She hasn't looked out of the window at the laundrette more than nine times.
+47 T.LA In the laundrette somebody's reading out loud, very quietly, to the machines.
+48 SU.LA "Lost: one evening, blue," Sunny reads. "Answers to nothing. Last seen on the line between the shirts." He'd forgotten that one. It's not bad.
+49 T.PI The fog's moved off the pitch, and the groundsman gets to see what he's done. It's a pitch. It's just not quite the shape he'd had in mind.
+50 MA.AL Eleven cloves in. The robin follows a yard behind Mabel, like a small foreman.
+51 T.SQ Somebody's put a satsuma in the statue's hand. It gets the sun on it. It's the best thing in the square, and it cost next to nothing.
+52 RO.T1 Roz's hand comes out from the covers, feels about for a clock, finds a cat, and accepts it.
+53 IM.BK Imre looks at his saucer by the door, with its one roll, and tells a woman with a very nice hat that no, it's spoken for.
+54 T.FE Mid-river the last of the fog comes off the ferry all in one go, like a sheet off a statue.
+55 OD.FE There are eleven aboard for the five to nine, and every one of them on the bow side. Odile has to ask a few to move over, for the balance.
+56 WA.FH "Dear Mrs. Achterberg. Thank you for yours." Walter stops. Thirty-eight years a postman, and nobody told him this was the hard end.
+57 T.LB A stripe of sun gets in at the library and goes along the shelves, reading the spines. It gets to 211 and there's a gap. There's been a gap there for twenty-three years.
+58 NK.BY Nkechi washes the box the cake came in. It's a perfectly ordinary box. She puts it on the shelf with the enamels.
+59 T.CH From the tower you can see everything again: the hill, the Row, the quay, the river with one boat on it. It looks like it's been rinsed.

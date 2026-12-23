@@ -1,0 +1,60 @@
+00 T.CH Eleven o'clock. That's as high as it's going to count until tomorrow. After this it's twelve, and twelve's a different sort of number.
+01 LE.CF The chip shop's shut, and it's clean, and there's nothing left to do in it. Leo turns off the sign. FISH & HIPS goes out one letter at a time.
+02 JU.FH June goes round with the torch pointing at the floor. It makes a small yellow room that comes along with her.
+03 T.RV You can hear the water against the wall now. It's found its place in the story, and it's just going to go over the last bit once more.
+04 SU.LA Sunny's put both gloves on a hook by the door, holding on to each other. He's put a card under them. TAKEN, it says.
+05 PE.HW Percy's got his coat on. It's nineteen steps. He takes the coat off again.
+06 T.T3 There's a clock on the mantelpiece that's been told to budge up. It's found it can see the window from here.
+07 FX.AL The fox does the allotments row by row, in case they've improved. She stops at nine. She has a sniff. Hm, she thinks, and she goes round it.
+08 TO.T4 Tove puts her light out. She lies there, saying four lines over, in the dark, like someone feeling for a tooth.
+09 GI.RS Gideon does the levels. He does the chair. He does the levels.
+10 T.BY One of the masts is tapping. It's only a rope. It's saying: still here, still here, still here.
+11 CO.VI Constance is in bed with a book. It's by somebody who's still sure of everything. She keeps wanting to give him a biscuit.
+12 LE.QY Leo sits on the quay with his feet over the water, and a bag of scraps. It's just as it was. There's no one up on any of the roofs. He checks, though.
+13 LE.QY He says it, to the river, to see. "Hello. I'm Leo. I'm here to help. Can you tell me your name?" The river thinks about it.
+14 T.QY I'd like it on record that he waited.
+15 PE.HW Percy goes up the wrong stairs. It's the first time he's ever been up them after the shop shut. He's carrying a flask, a foil parcel, a cassette and two cups.
+16 PE.RS "Only me," says Percy at the studio door. "Come in," says Gideon.
+17 T.RS So there's somebody there to correct him.
+18 PE.RS Percy looks at the walls. He reads quite a lot of it, going slowly round, with his cup in his hand. "I'd say you'd got a listener," he says.
+19 GI.RS "It's the driver," says Gideon. "I know," says Percy. "I've heard her go past. She turns you up on the hill."
+20 T.TR Three lights left. Two of them are bathrooms.
+21 MA.T3 Mabel wakes up, and it's only twenty past eleven, and there's nothing the matter. She lies there and has a look round at it.
+22 HA.T2 It's too quiet. Hana gets up, and goes along the hall, and holds her hand in front of a very small nose. Out. In. Out. She stays for a few more, because they're so good.
+23 T.SQ The dog who does the statue is asleep in Mr. Aldous's kitchen, running.
+24 PE.RS "She used to do this from a chair like that one," says Percy. "She'd kick her shoes off. You'd hear them go." He listens for it. "There was always a gap between the first one and the second."
+25 GI.RS Gideon puts it on the list. He writes: "2. Leave a gap."
+26 T.RV The ferry's come up level with the quay. If you were standing there you'd be able to look her straight in the name.
+27 JU.FH "June?" says Mrs. Petrie. "Has the post been?" "Not till morning," says June. "Oh, good," says Mrs. Petrie. "It's still to come, then."
+28 OD.QC In her sleep Odile takes the ferry over to the other side, and all of them are there, everyone that she's ever taken, and they've got the right change, and she won't have it.
+29 T.LA The lights in the laundrette stay on all night. It's in the lease. Sunny thinks that it's in a few other things as well.
+30 T.CH Half past eleven. You can feel the clock gathering itself up. It's got the big one to do in half an hour, and it was four seconds late last night. It knows.
+31 LE.TR Leo goes home the long way, which goes past number one. There's a cat in the window. They look at each other. One of them blinks, slowly. Then the other does.
+32 CO.VI Constance has gone to sleep with the light on, for the second night running. The book's slid down. He's still going on, in there, against the blanket.
+33 T.FL Mist again. It's come up out of the ditches to see if there's going to be another one.
+34 PE.RS "What's another word for at last?" says Percy. "Seven letters." Gideon thinks. "Finally," he says. Percy counts it on his fingers. He's quite moved.
+35 SU.LA He'll shut his eyes on the bench for a minute, thinks Sunny. The dryers are warm. There's a book on his chest, open and face down. She'd have a fit.
+36 FX.SQ The fox comes back to the middle of the square, and sits. She looks up the hill, and down the hill. They're all in tonight. She'd wondered.
+37 T.SQ The cloud's gone. There's the moon again, all of it, as though it's been round the back to check that it was locked.
+38 WA.FH Walter dreams about a round with one letter in it. He's got the whole day to do it. He goes past each of the gates, and says good morning, and the bag gets lighter and lighter.
+39 LE.CF Leo hangs up a shirt on the back of the door, where he'll see it. It hasn't been ironed. But it's been hung up.
+40 GI.RS "Will you do the tides?" says Gideon. He's not looking at him. He's cleaning a record that's already clean. "It's only four numbers. You'd just have to read them out."
+41 PE.RS Percy puts down his cup. There's a good long gap.
+42 PE.RS "I'd cough," says Percy. "I'd hope so," says Gideon.
+43 T.HW Down in the shop forty-one kinds of hinge hear somebody upstairs say "Low water", and stop, and say "Low water" again.
+44 NK.BY Nkechi's asleep with both boots off.
+45 T.BY On the board by the loft window the paint's drying, from the edges in. There's a small town with all its lights on. In the dark you can't tell which one's the picture.
+46 T.T1 At number one, on the floor by the bed, there's an alarm clock that's about to be the only person who's ever got Roz up for fun.
+47 IM.BK Up on the hill, down on the quay, and in a room over a bakery, there's this: in, and out. In, and out. They're not in time. It's still the loudest thing in the town.
+48 JU.FH June writes up the log. "11.45 ALL WELL," she puts. She'd meant to do it in her own handwriting. It's come out in capitals.
+49 T.RV An hour and a bit of the tide to go. It's in no doubt about its welcome.
+50 ME.SQ It's ten to twelve. I've got ten of these left. I've been putting off saying so.
+51 ME.SQ There's only the one day here, you see. I didn't write a Monday. When it gets to the end, it goes back to the start, and they do it all again, and it's new to them.
+52 ME.SQ I used to think that'd be the sad part. But I've been through it now, minute by minute, and I didn't find one I'd have wanted them to skip.
+53 ME.SQ And there was that hour, in the middle of the night, that nobody'd planned on. It was only left over. Look what they did with it.
+54 HR.RV The heron. Yes. All right. It was just a heron. It was magnificent.
+55 GI.RS "Five minutes," says Gideon. Percy smooths out a piece of paper with four numbers on it. He takes his shoes off, one, and then the other.
+56 T.FH A radio goes on, turned down low, at the nurses' station. It's June. She's sitting.
+57 T.TR A light's come on at number one. Then number three. That's nothing, that's a glass of water. Then there's one at the vicarage. There was one there already.
+58 RO.T1 Roz turns over in the dark, and turns the dial until it's just hush, with a clean window behind it. She reaches out. She flicks the bedside lamp off, and on. Off, and on.
+59 GI.RS Gideon sees it. He looks at Percy, and Percy's seen it too. He leans in to the microphone, above the hardware shop, and the clock on the hill breathes in.

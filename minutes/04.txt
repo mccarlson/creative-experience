@@ -1,0 +1,60 @@
+00 T.CH Four o'clock strikes. Of the sixteen people I'm keeping an eye on, three are awake, and one of those is thinking of giving it up.
+01 IM.BK "Well," says Imre to his grandmother, in the only language she'd have it in. "You could have written it more clearly."
+02 GI.RS Gideon puts his coat on, picks up his keys, and opens the email on his phone, with his thumb above the button. He'll do it on the way down.
+03 JU.FH Room nine only wanted to know if it was still Sunday. June said it was still very much Sunday.
+04 T.RV The tide's well down, and the ferry has sunk with it till only its new name shows above the slip. There's no one to see. It's still true, though.
+05 GI.RS! At the bottom of the stairs, Gideon treads on paper. It's bus tickets, yards of them, still joined. "2ND SONG: YES." "TOO MUCH FLUTE." "SIX YEARS, NEVER MISSED ONE. DON'T YOU DARE STOP." He sits down on the bottom step.
+06 GI.RS "FLASHED MY LIGHTS," says one of the tickets. "WAS BEHIND LIBRARY."
+07 GI.RS Gideon reads the whole ribbon through twice, feeding it from hand to hand in the light of his phone. It's got a serial number every four inches. It's all from the same bus.
+08 T.RS The phone's light goes out by itself. Under the darkened glass there's still an email, open, ending "with real gratitude". It's got one word too many, and a thumb deletes the lot.
+09 FX.BK The fox gets a corner of a poppy seed roll in her dish. She takes it away behind the bins and is a long time about it.
+10 IM.BK Imre makes another batch, and covers it, and sits down without being told.
+11 T.TR Number seven's burglar light comes on for a leaf.
+12 GI.RS Gideon goes back up the stairs. He'd been going home. But home's only the room behind the studio, so he's not had to go far to change his mind.
+13 T.AL Frost on the bean poles, frost on the water butt, frost on a scarecrow in what was once a very good blazer.
+14 MA.T3 Mabel wakes at fourteen minutes past four, as she's done since she had cows. She hasn't had cows since 1979. She turns over with great satisfaction.
+15 T.LB It's dark in the library, apart from the little green sign that shows a man leaving. He's been leaving for years. He must like it there.
+16 JU.FH June folds the good blanket and puts it back in its cupboard, and thinks: but I didn't get this out.
+17 GI.RS Gideon looks for drawing pins.
+18 T.RV Out in the middle a sandbar has surfaced, long and pale. The seals are thinking about it.
+19 T.QY The mooring ropes hang slack as washing lines. At this state of the tide the whole quay looks like it's exhaled.
+20 HA.T2 Hana's awake, and Ines is awake, and they look at one another in the dark like two people who've turned up to the same wrong meeting.
+21 IN.T2 There's a smell about her mother tonight that Ines files under New: cold air, ink, and something from an oven.
+22 OD.QC Odile turns her pillow over, and the other side has been cold and waiting for her all this time, bless it.
+23 T.SQ A cat who isn't Admiral crosses the square with the air of someone who's heard the vacancy's been filled.
+24 PE.HW Percy's teeth are in a glass by the bed, next to a photograph, which has a smile that does for both of them.
+25 GI.RS Gideon pins the ribbon of tickets round the studio wall at eye level. It goes past the door, over the window, round the clock, and meets itself with an inch to spare.
+26 T.CF Something small is living well behind the chip shop's freezer.
+27 T.T2 It's a rule at number two that nobody says "she's nearly off". It was agreed in week three, after an incident.
+28 WA.FH Walter's lamp clicks on. He finds a piece of cloud, tries it, and it's a different cloud. He clicks the lamp off. Good to have it ruled out.
+29 T.CH If you stood in the clock room now you'd hear the pendulum say the same two things over and over, like a couple in a car.
+30 IM.BK It's half past four and the bread goes in: twelve white, twelve brown, six of the seeded for the people who've been told to.
+31 JU.FH June's feet hurt in the exact shape of June's shoes.
+32 T.FL Mist is starting on the far bank. It comes up out of the ditches a bit at a time, like an audience.
+33 LE.CF Leo turns over in the box room above the chip shop. There's a letter on his chair he hasn't posted, and football boots he hasn't cleaned, and a smell of cat he hasn't explained.
+34 T.BY In the boatyard there's a hull that's been nearly finished since 2003. It's on its third owner. They all loved it, that was never the problem.
+35 GI.RS Gideon lies on the studio couch with his coat over him and looks at the wall. "TOO MUCH FLUTE," he reads, and laughs so suddenly he frightens himself.
+36 T.RV The seals have thought about it. There are two on the sandbar now, end to end, like a sofa.
+37 CO.VI Constance's cat-shaped doorstop has fallen over in the draught. She'll set it on its feet in the morning, and say sorry to it, and check that nobody heard.
+38 T.HW A mouse trots along the counter of the hardware shop, past the mousetraps, reading the prices.
+39 SU.LA Sunny dreams of a sock so long that he can't find the other end. It isn't a nightmare. He's folding as he goes.
+40 IM.BK Twenty to five. Imre plaits a loaf without looking, the way other people crack their knuckles.
+41 T.TR The first of the fog feels its way into Tanner's Row and stops at each gate, like someone new on the round.
+42 NK.BY Nkechi's asleep. That's an hour and forty-one minutes. She's still got one boot on.
+43 T.SQ Fog comes up as far as the statue's knees.
+44 JU.FH The kettle at Fennel House takes four minutes. June has learned to spend them looking at the river, or where the river is.
+45 T.QC The fog arrives at the quay cottage and leans on the glass. It wouldn't come in. It's only looking.
+46 FX.AL The fox turns round three times beneath the potting shed and lies down with her nose under her tail. Good night. Good night, all told.
+47 T.CH From the tower, if you could see anything, you'd see that you couldn't see anything.
+48 T.BK The bakery's window has steamed up behind the prices, and the lamp behind it makes the only orange thing in the town.
+49 FI.T2 Fitz dreams he's looking for a leak. It's a good dream. He finds it.
+50 HR.RV The heron's in the shallows now. The fog has taken its legs, so it appears to be hanging from something.
+51 T.LA There's a little book in the lost property basket between a glove and an umbrella. Of the three, it's the only one that's not lost.
+52 T.RV Quietly, below the slip, the water's still going out. It'll be at it for another hour and twenty minutes, and no one's ever thanked it for being thorough.
+53 WA.FH Walter gives it up as a bad job and gets up to shave. A man should be ready for the post.
+54 T.T4 Tove's alarm is set for half past seven, Sunday or no Sunday. She thinks lie-ins are for people whose books aren't any good.
+55 JU.FH June hears an electric razor going at five to five and thinks, oh, Walter.
+56 T.PI The fog has taken the football pitch, including both goals. It's nil-nil.
+57 IM.BK Imre puts one poppy seed roll on a saucer on the shelf by the door, by itself. It's for whoever it was. He doesn't know what they look like, but he'll know.
+58 T.FL A single light on the station platform across the river has got itself a halo, and is trying not to make too much of it.
+59 T.SQ The very last of the moon-shadows on the square goes soft, and goes.

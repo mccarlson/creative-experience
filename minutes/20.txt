@@ -1,0 +1,60 @@
+00 T.CH Eight o'clock. There's a slow count from the tower, and doors shutting softly all the way down the hill.
+01 JU.FH "Right," says June, and she's on.
+02 T.T1 Admiral asks to go out. Everyone at number one looks at him. He says he'll leave it, then.
+03 LE.CF It's quiet enough in the chip shop to hear the clock and the eggs.
+04 TO.T4 There's a poem in Tove's drawer from 1994, and another from 2003, and one that's mostly crossings-out from last winter. She takes out the winter one. It's not as bad as she'd put it away for.
+05 OD.QC Odile leans her letter up against the teapot, where she can see how fierce it looks from the front.
+06 MA.T3 Mabel's knitting. She doesn't enjoy it. It keeps the wool in its place.
+07 HA.T2 Hana's lying on the hall floor beside the cot, with her hand through the bars. She'll get up soon. It's just that somebody's holding on to one of her fingers.
+08 T.SQ Under each lamp in the square there's a round of light, with nobody in it, like a stage that's waiting for them to agree on the play.
+09 CO.VI "You don't have to know what to do," Constance is saying in the vicarage kitchen. "You could just have a biscuit first."
+10 SU.LA A dryer stops, and someone who's been leaning on it looks up as if they'd been woken.
+11 RO.T1 Roz is plaiting Bea's hair. It's the best sort of talking. You can't see each other's faces.
+12 BE.T1 "Do you like Sundays?" asks Bea. "Hold still," says Roz. "I like this one."
+13 T.RV Up in the reeds something goes plop. Something else, a bit further on, goes plop. It could be a conversation.
+14 GI.RS Gideon takes the tin marked TIDES, L. VANE off the shelf by the window. It's still warm from the sun, or he likes to think it is.
+15 PE.HW Percy's doing the crossword. Nine letters: "bearing". It isn't until he's written it in that he looks at it. PATIENTLY. No, that's not right. That's patience and a bit.
+16 NK.BY There's red under the yellow. That's what was wrong. Nkechi goes round all the windows again, and warms them up from behind.
+17 IN.T2 The finger's still there. She checks it, every so often, with a small squeeze. Yes.
+18 T.TR Somebody's practising the cello at number nine. It's the same four bars. By now the whole Row's leaning on the third one.
+19 FI.T2 Fitz stands at the back door and looks at the moon. It was just like this last night. He thinks about that bed, dug end to end. He'll never know. He rather likes it.
+20 WA.FH Walter's tired tonight. It's a good one. It's in his legs, where it used to be.
+21 T.LB In the dark library, 211's full, and 821's got one out.
+22 LE.CF Leo's written "iron a shirt" on his hand, over the top of "vinegar".
+23 T.CH There's a bat out over the churchyard, writing something quickly, and rubbing it out.
+24 MA.T3 "It'll want a mulch," says Mabel out of nowhere, over the needles.
+25 OD.QC The wireless is on. It's an orchestra tuning up. Odile likes that part. After that they all go and agree with each other.
+26 T.QY The bench has got dew on it already, two patches less than the rest.
+27 RO.T1 "Teeth," says Roz.
+28 BE.T1 "Did he have his haddock?" "Yes." "All of it?" "Bed," says Roz.
+29 T.T1 On the wall, where it used to say WHERE HE IS NOT, there's a square of clean paint. The list's gone in a box with the envelopes. It says CLOSED on the lid.
+30 BE.T1 Lights out at number one. There's a girl, and there's a cat on her feet. "Good night, Admiral," she says. She doesn't have to say it out of the window.
+31 BE.T1 "Mum?" says Bea. "Do you think he knows that people went looking for him?" "Yes," says Roz. She thinks about it on the stairs. "Yes, I think he'd know that."
+32 T.PI A crow says something in its sleep about the offside rule.
+33 SU.LA Sunny cleans the lint out of the filters. It's grey, and it's soft, and it's a bit of everyone.
+34 JU.FH June reads Mrs. Petrie the last page of her book first, by request. She doesn't like to go to sleep worried.
+35 HR.RV Something's moving in the shallows. It's the heron. So the post was a post.
+36 CO.VI The person who didn't want anything's gone home. They stopped at the gate, and looked back at the lamp, and did up their coat.
+37 GI.RS Gideon tries out loud: "This one's for the driver of the night bus." He tries it again, lower. He tries it like a man who hasn't been practising.
+38 HA.T2 Hana gets her finger back, and creeps out on her elbows, past the board that squeaks, like someone leaving a museum with something.
+39 T.T2 There's nobody crying. They look at each other across the kitchen. They don't dare do anything with it.
+40 T.RV The channel's half full. The ferry's come up off the mud, and she's floating.
+41 TO.T4 Tove writes "Untitled" at the top of the first blank page. She crosses it out. She puts "Returns".
+42 NK.BY There's one window in the painting still dark. It's the loft over the boatyard. Nkechi looks at it with her head on one side.
+43 T.CF The chip shop cat, who's never been given a name because he's not staying, is asleep in the box marked STRAWS, where he's slept since 2017.
+44 LE.CF Leo has shut his eyes for one second. "Shop!" says a voice. It's his aunt. She's come down to see if he's eaten.
+45 PE.HW Seven letters, "at last". Percy hasn't got it. He'll leave it. It'll come up on the stairs.
+46 T.SQ A hedgehog crosses the square like something on a string.
+47 FI.T2 "Shall we watch something?" whispers Fitz. "Yes," whispers Hana. They sit down. They're asleep before it's asked them who's watching.
+48 T.T2 It goes ahead and shows it to them anyway.
+49 MA.T3 Mabel's yawned. She looks round sharply to see who did it.
+50 T.BK The bakery's dark, except for the pilot light, small and blue, sitting up.
+51 IM.BK Imre's asleep, with one hand outside the blanket. There isn't any flour on it. He'd washed it for company.
+52 T.AL Down in bed nine there's something starting. You can't see it, and it'll be weeks yet. It's only that the garlic's been put the right way up in the dark, and it knows what to do.
+53 OD.QC Odile washes one cup, one plate and one knife. She does it with the radio up, as though there were a crowd.
+54 SU.LA It doesn't need an end, Sunny thinks. He crosses out the space he'd left.
+55 T.CH From the tower there are thirty-one lights on in Quillet. I like it at this time. You can see where they all are.
+56 JU.FH June looks in on Walter. His eyes are shut. He's breathing very evenly. The badge is pinned to his pyjamas.
+57 WA.FH "I'm asleep," says Walter.
+58 ME.SQ I've not got a window in this town. I've just got the minutes. I like to think that if I did, it'd be one of the ones you can't quite account for, and someone would've counted it.
+59 T.TR The cello gets to the third bar, and goes over it, and out the other side. All along the Row, they breathe out.

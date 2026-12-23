@@ -1,0 +1,60 @@
+00 T.PI One o'clock, only the once. Quillet Reserves kick off against Overwater, uphill, into the sun.
+01 LE.PI One-nil to Overwater. Leo picks the ball out of the net, still full of good will.
+02 FI.PI Fitz has been made linesman, because of his back. He's got a tea towel on a stick. He raises it to be on the safe side.
+03 MA.PI Mabel's brought a folding chair to the football. She's never watched a match in her life. She unfolds it at boot height.
+04 PE.QY Percy's still on the bench. He's turned the tape over. The other side's blank. He listens to some of that as well.
+05 OD.FE The one o'clock boat has a wedding guest on it, in heels, a day late. She's stopped hurrying. She's looking at the water like it's a decent second choice.
+06 RO.BS "Is this the right bus?" someone asks. "Where are you going?" says Roz. "I don't know yet." "Then yes," says Roz.
+07 NK.BY Nkechi's painting has a hill in it now. All the windows are dark but she's left the board bare where they go. She'll decide about them later.
+08 TO.LB There's no one in the library. Tove does a small, contained dance between Biography and Travel.
+09 T.LB Upstairs, someone turns over in bed. The dance stops. It goes on again, softer.
+10 SU.LA Sunny turns the BACK SOON sign over and reads the back of it. OPEN, it says. He'd never noticed that they were the same sign.
+11 T.PI Two-nil. It took a deflection off a crow.
+12 CO.HL The lunch club has reached the stage of the crackers left over from last Christmas. One old man won't take his hat off now till he's buried in it.
+13 LE.PI Somebody shoots, and Leo gets there. He doesn't know how. There's just the ball, held against his chest, warm, like it had been frightened.
+14 MA.PI Mabel's got the boots of eleven players and two managers. Studs, studs, studs, trainers. She turns round in her chair, and looks along the line at the linesman.
+15 WA.FH Walter practises going up the garden path at Fennel House, with a frame, and an envelope in his top pocket. It's twenty-two paces. He used to do nine miles.
+16 GI.RS Gideon's written to his mother. "Slept in, sorry. All good here." He looks at that. He goes back and puts another "good" in.
+17 T.BK A child's breathed on the bakery window and drawn a smile, so it falls across the baker asleep in the chair. It fits quite well.
+18 IN.T2 Ines sneezes. She blames the cat.
+19 HA.T2 Hana looks up her old work email. It's got nine hundred messages in it. She closes it, opens a drawer, and gets out her good magnifier, and polishes that.
+20 BE.T2 "Mrs. Achterberg's asking about feet as well," Bea tells Hana. "I think there's more than one case."
+21 T.PI From the touchline comes a smell of liniment and orange peel, and a noise like somebody shouting "Trevor" down a well.
+22 FI.PI Fitz bends to pick up his flag, and says something that the crows will be repeating all week.
+23 MA.PI Bent like a question mark, thinks Mabel. Size eleven, if he's an inch. She gets her stick out.
+24 OD.FE Odile's putting the tide table up on its nail for the week. The hour's gone and the numbers have all shuffled along one, and the river hasn't been told.
+25 RO.BS Roz's bus passes the ferry, and Odile rings, and Roz hoots. They've done that every Sunday for eleven years. They've met twice.
+26 T.SQ The statue's down to one satsuma. The dog's asleep at his feet, looking like part of the design.
+27 PE.QY Percy gets up. His knees tell him what time it is. He tucks the cassette player inside his coat, on the left.
+28 PE.HW "Back," Percy writes on the sign at the shop, and crosses out "at some point".
+29 T.HW There are two people outside waiting to buy a hinge. They've been getting on so well they've forgotten what sort.
+30 NK.BY Nkechi steps back from the board, and back again, and ends up sitting on the bed. It's all right, she thinks. She tests the thought for weight, and it's still all right.
+31 T.RV The tide's drawing off, leaving a dark stripe on the quay wall to show how far it was prepared to go.
+32 LE.PI Another save. "KEEPER," shouts a man from Overwater, in disgust. Leo's never been so happy.
+33 CO.HL Someone at the lunch club's telling Constance about a kind thing that nobody ever owned up to. In 1974. They still think about it. They'd like to know who to be grateful to.
+34 CO.HL "Well," says Constance. She thinks of a sliver of oak. "Perhaps you could just be grateful in a general direction."
+35 T.PI Half-time. Two-nil. There's a plate of oranges, and a pumpkin, for reasons that nobody goes into.
+36 MA.PI "You," says Mabel to Fitz. "What's the matter with your back?" "Slept funny," says Fitz. "I bet you did," says Mabel.
+37 MA.PI There's mud in the welt of his boots. It's black, with a bit of orange clay to it. She knows that mud. She's been adding manure to that mud since before he was born.
+38 FI.PI "Do you garden at all?" says Mabel. "Me?" says Fitz. "No. Haven't got the time." He goes red from the neck up, like something coming to the boil.
+39 MA.PI Mabel looks at him for so long that he offers her an orange.
+40 MA.PI She takes it. "You want to put a hot-water bottle on that," she says. "Low down. And bend your KNEES next time." She folds up her chair and she's gone before he can say, next time what?
+41 FI.PI Whose was it, then? thinks Fitz. He looks over at the allotments. They all look alike from here.
+42 MA.AL Mabel takes out her notebook. DUG BY PERSON UNKNOWN. She licks the pencil. She crosses out the UN.
+43 T.PI There's cloud coming over the hill, in a queue. The second half gets going under the first of it.
+44 T.AL The robin counts the cloves. It isn't that he wants them. He just feels that somebody should be keeping an eye.
+45 HA.T2 Hana's put a baby down so gently that the cot didn't notice.
+46 SU.LA Sunny sits down with a pen, at the first of the spare pages. The dryers go round. He writes the date, and stops, because it's a good one.
+47 T.LA In dryer two, a red scarf keeps catching up to a blue shirt, and keeps just missing.
+48 GI.RS Gideon's making a list for tonight's show. At the top he's put: 1. Something with a flute.
+49 OD.FE Odile looks up at the sky, and then puts her second hat back on over the first. She's never needed the radio for this.
+50 PE.HW Percy sells two hinges, GOOD, out of the good drawer, to two people who've only got one door between them. He doesn't ask.
+51 T.QY The pub's got one table outside. A man's sitting at it with a coat on, being summer about it.
+52 BE.T2 Bea's timeline is the length of the Doyles' hall. The line goes up to 1:59, and then there's a gap, and then it says 2:00, and she's drawn a small door in the gap.
+53 BE.T2 "What's that?" says Hana. "It's where everything happened," says Bea.
+54 LE.PI Three-nil. "Unlucky," says the striker, and helps Leo up, and they both mean it, more or less.
+55 RO.BS There are eleven aboard and the windows have steamed up. Somebody small has drawn a bus on one of them, with a bus driver, who's got a very big smile, and six arms.
+56 JU.LB June dreams she's in a boat. Someone else is rowing.
+57 IM.BK Imre wakes up in the window with a crick in his neck, in front of four children and a spaniel. He bows, as far as the neck will let him.
+58 WA.FH "It's going to rain," they tell Walter. "It's always going to rain," says Walter. "It's only a question of whether you've got the cape."
+59 T.RV Wind's got up on the river. It's going along backwards, ruffling everything the wrong way, like an uncle.

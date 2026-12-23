@@ -1,0 +1,60 @@
+00 T.CH Two o'clock strikes, once, in the ordinary way.
+01 IM.BK Imre climbs the stairs to a proper bed. He's left the chair in the window.
+02 T.TR All along the Row people look up at the sky, then at the washing, then at the sky, like a tennis crowd.
+03 NK.BY Nkechi shuts the loft window and gets a jumper on, and a coat. She's got something to say to someone, and she's thought of a way of not saying it.
+04 LE.PI A free kick. Leo sets up his wall. The wall's mostly discussing where to eat.
+05 T.PI Quillet score! No one's ready for it. There's silence, and then a small elderly cheer.
+06 FI.PI Fitz had his tea towel up. He looks at it. He puts it down again and tucks it slowly behind him. Three-one.
+07 TO.LB "Have you got this one in large print?" somebody asks. It's the one from the front table. "No," says Tove, "but he does speak up."
+08 HA.T2 Hana's got all the good words. "Palimpsest," she says to Ines. "Vellum. Marginalia." Ines blows a bubble, and it bursts, and that's a word as well.
+09 T.RV The first drop of rain lands in the river. You've got to admire the confidence.
+10 T.SQ It's raining. The square turns from grey to black, one coin at a time.
+11 T.TR Every back door on the Row goes at once. There's a flurry of sheets. A bra's lost, and is presumed heading for Overwater.
+12 OD.FE Rain on the ferry. The six aboard get in under a wheelhouse built for one, and become fairly well acquainted.
+13 RO.BS Roz stops where there isn't a stop, for a man with no umbrella, and then for a woman with one, so she won't feel left out.
+14 T.AL It rains on bed nine. It goes straight down into the loosened soil, all the way in, just as it's supposed to, and gets to the garlic.
+15 MA.AL Mabel's in the potting shed with the door open, listening to rain going into ground that she didn't have to dig. She'd not call it happiness. She'd call it drainage.
+16 FX.AL Under the floorboards the fox lifts her head. There's a boot above, and rain above the boot. She puts her head back down. It's a good solid old woman, as roofs go.
+17 T.PI The far goal's disappeared. The crows think it's an improvement.
+18 LE.PI Leo's soaked to the bone. There's a river going down his neck, a lake in each glove, and he's got an interview.
+19 CO.HL Constance washes up for twenty-one, with an apron on over her collar. The rain's on the hall roof like forty people clapping politely.
+20 SU.LA The rain brings nine people into the laundrette, and two of them have even got laundry. Sunny makes tea.
+21 T.LA Someone says, "Who writes these?" She's pointing to the corkboard. Everyone looks at it. Sunny looks into the teapot.
+22 SU.LA "He's in the library," says Sunny. "You'd have to ask there." His ears have gone the colour of a hot wash.
+23 PE.HW In the hardware shop there's a run on buckets. Percy goes round with a cloth over his arm like a head waiter.
+24 GI.RS There's a drip in the studio. Gideon puts a saucepan under it. It's in four-four time. He listens for a bit, then gets the microphone.
+25 T.BY Rain drums on eleven upturned hulls, each with a note of its own. The half-built one's the best. It's the only one that's still all hope.
+26 WA.FH Walter watches the rain come up the garden path like someone with a parcel.
+27 T.QC The gutter at the quay cottage leaks just above the back step, and it's leaked for so long that there's a cup-shaped place worn in the stone, and a wren who has baths there.
+28 NK.SQ Nkechi waits it out in the bus shelter. There's a sign in there that she did in her twenties. The S is showing off. She forgives it.
+29 JU.LB The rain gets as far as June, asleep under the slates, and she turns towards it.
+30 BE.T2 "All the clues will be washing away," says Bea at the window. "Isn't it lucky you've got them in envelopes," says Hana.
+31 T.PI Four-one. The ball's floated in on its own. It's put down as an own goal by the weather.
+32 T.RV Rain on a river. You'd think it'd be pointless. The whole surface jumps up to meet it.
+33 OD.FE "I love this," says one of the six in the wheelhouse, and then looks embarrassed. "So do I," says Odile, who's never told a soul.
+34 CO.SQ Constance runs over the square with a tea tray over her head.
+35 CO.LB She gets to the library doorway, wet through, and shakes herself off, and looks up, and there it is. On the front table. On the good stand. Face out.
+36 CO.LB "RECENTLY RETURNED," reads Constance. "Ah," she says.
+37 TO.LB "It was very well looked after," says Tove, not looking up. "There's a tea stain at chapter nine. I thought that was a nice place to stop."
+38 CO.LB "I didn't stop," says Constance. "I just didn't agree with him." "And the fine?" "It's correct," says Constance. "I checked it twice."
+39 TO.LB Tove slides the cheque back over the desk. "We did away with fines in 2019," she says. "You'd have known, if you'd come in."
+40 CO.LB They look at one another. Then the vicar starts to laugh, and has to hold on to Biography.
+41 T.LB They've got twenty minutes until closing, two chairs, one radiator, and twenty-three years.
+42 LE.PI It's all over, four-one. Leo shakes hands with everybody, including the dog.
+43 FI.PI Fitz wrings out his flag and then his hat. "Did we win?" he says. No one's sure how to tell him.
+44 T.PI The teams walk down to the ferry together in the rain, eleven one way and nine the other and a dog in between, all the same colour.
+45 PE.HW Percy's out of buckets. "Take that one," he says, of the one in the window that's been part of the display since the Jubilee.
+46 HA.T2 The rain has put Ines to sleep, and then Hana, and then the cat. Bea sits with them all. Someone's got to be on watch.
+47 RO.BS The wipers go: not yet, not yet, not yet.
+48 T.CH It's thinning. You can see the hill from the river and the river from the hill, with only a bit of bead curtain in between.
+49 SU.LA "It's stopping," someone says in the laundrette, and nobody gets up.
+50 T.SQ And it's stopped, except for the trees, who are passing it on.
+51 T.QY Everything's dripping, and the sun gets in under the cloud, low down, from the side, as though it had left something here.
+52 T.RV A rainbow. One end's in the allotments and the other's in the middle of the river. Quillet stops what it's doing and comes out on the step, and stands there with a tea towel.
+53 OD.FE The ferry goes through the end of it. Odile keeps her eyes front and both hands on the wheel. You wouldn't want to make a fuss.
+54 WA.FH "There's your cape sorted," says Walter to the sky.
+55 BE.T2 Bea wakes up Ines specially. "Look," she says. "It's your first one. You've got to look." Ines looks at Bea.
+56 IN.T2 It's got two eyes, and a mouth, and a gap in its teeth, and it's pointing at something. Ines has never seen anything so good.
+57 T.AL Bed nine's got a rainbow standing in it. Mabel looks round for whoever's responsible.
+58 T.SQ It fades from one end, like it's being rolled up. For a while people go on looking at where it was, and then at who they're standing beside.
+59 TO.LB Tove's meant to close in a minute. She gets up, turns the sign round, puts on the kettle, and sits down again with the vicar.

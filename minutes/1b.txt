@@ -1,0 +1,60 @@
+00 PE.CH Percy catches the pendulum and holds it. The clock stops. You can't wind it backwards, so once a year he stops it and waits an hour for the world to come round again.
+01 T.SQ So it's one o'clock again. In Quillet the quiet that follows is an unusual kind, like the quiet after someone says "keep the change".
+02 GI.RS "It's one o'clock," says Gideon. "I've nothing written down for this. The schedule goes from one fifty-nine to two." He turns the page over. Blank.
+03 IM.BK Imre looks from the bakery clock to his phone and back. He came down for two o'clock, and two o'clock has gone. He's an hour early, with a hot oven.
+04 NK.FE Nkechi walks down the slip in her socks and boots, with white enamel, one good brush and a lamp turned low, and steps aboard the ferry.
+05 JU.FH No bells at Fennel House. June sits, by accident, and finishes a sentence: "In three years I have never once seen Leo pretend to be busy."
+06 BE.T1 Bea starts with the hall clock. You move the big hand all the way round once, backwards, and it feels like getting away with something.
+07 FI.AL Fitz stops the van by the allotment lane because there's a gate, and moonlight, and a spade standing in bed nine as if somebody had just been called in.
+08 CO.VI Constance works out twenty-three years of fines on the back of her sermon. She checks it twice. Then she goes to find her chequebook, and then her shoes.
+09 MA.T3 "Dear Mr. Pym," writes Mabel. She sits back. In 1961 he brought her a letter she'd been dreading, and he waited at the gate till she'd read it.
+10 RO.BS The timetable says a bus leaves the square at ten past one. It doesn't say which. Roz starts the engine and runs it again, empty, on a point of principle.
+11 FI.AL The ground is soft. Fitz only means to turn over the one row. He's left the van's headlights on, down in the lane, and hasn't noticed.
+12 JU.FH! June writes: "If I were on the floor and frightened, he is who I'd want to see come round the door." She reads it once and presses send before she can improve it.
+13 LE.BY Leo finds the hinge. It's twenty feet up, on the ridge of the boat shed, and it's a cat. It has the expression of someone who'd meant to be there.
+14 HA.BK Hana walks out with Ines asleep in the sling, just to feel some weather, and stops at the bakery window to read the card. She reads old handwriting for a living. She used to.
+15 PE.CH By the tower it'll be two o'clock for the next forty-five minutes. Percy has nothing to do but be here. He eyes the church stairs. That lectern has wobbled since Easter.
+16 JU.FH June puts her head down on her arms, to rest her eyes, next to a sandwich with two bites out of it.
+17 WA.FH Walter goes by in his slippers to ask for water, sees June, and gets the water himself. Then he gets his old cap from the back of the door, and puts it on.
+18 GI.RS Gideon threads the reel from the damp box. There's hiss, and then a woman's voice from 1991. "Good evening. Tide times for Quillet." He sits up very straight.
+19 RO.BS Lorna Vane's voice fills the empty bus. Roz pulls over by the war memorial to listen. She was nine when this went out. It used to mean bedtime.
+20 PE.CH In the church Percy gets down on the floor with a torch in his teeth. Above him, in the dark tower, his wife is on the radio, and the radio is dead.
+21 IM.BK An hour, thinks Imre. He looks at the butter. The sign painter's birthday is today. She told him last year, when he paid her in cake, and then asked him not to mention it.
+22 OD.QC Odile goes out to walk her thoughts round the block, coat over nightdress, boots over nothing. She turns up the lane, away from the slip.
+23 T.FE There's a small light down at the ferry. Anyone looking would take it for the moon on the water. Odile looks, and takes it for the moon on the water.
+24 LE.BY Leo has got as far as the gutter. "I'm not going to grab you," he tells the cat. "I'm just going to be up here too."
+25 CO.LB! Constance stands at the library's returns slot, looks both ways, and posts Why I Am Not a Christian with a cheque folded into chapter two. It lands like a dropped hat.
+26 HA.BK Hana has her nose to the glass. It isn't a stain over the word, it's a pen that ran out. You can see where the nib still pressed. Three letters. There's an accent on the first.
+27 WA.FH In June's log, in capitals trained on forty years of parcels, Walter writes: 1.15 ALL WELL. He looks along the corridor, and stands a little straighter.
+28 OD.LN There's a van in the lane with its headlights blazing and nobody in it. By morning that battery will be a brick. Odile tries the door.
+29 OD.LN! The van isn't locked. Odile leans in, clicks off the lights, shuts the door with her hip so it doesn't bang, and walks on. She's forgotten it by the corner.
+30 SU.LA Sunny hangs a BACK SOON sign on a laundrette with no one in it, and sets off up the hill with the Doyles' washing held to his chest to keep it warm.
+31 HA.BK! Hana pushes a note under the bakery door. "The word is ÓRA. Not a LITTLE patience. An HOUR of patience. Egy óra türelem. I think your dough wants to be left alone."
+32 IM.BK Imre, at the back with the mixer going, doesn't hear the note arrive. He's writing on a cake, and has the tip of his tongue out.
+33 NK.FE Nkechi lies on her stomach on the ramp and paints the I upside down. It's the letter that's been gone the longest. She gives it a little extra foot to stand on.
+34 PE.CH! Percy planes a sliver off a bit of oak, slides it under the lectern's short leg, and leans. Nothing moves. He leans harder. It's like leaning on somebody's word.
+35 TO.LA Tove lets herself into the laundrette, where there's a sign saying BACK SOON and all the machines have their mouths open.
+36 TO.LA! She puts the little book in the lost property basket. On the spine: 821 RAO. On the cover: Service Wash. He's in the catalogue now. There's nothing he can do about it.
+37 GI.RS "...and high water at eleven fifty-two," says Lorna Vane. She coughs. "Excuse me." Gideon looks at the reel going round, and then reaches for a blank cassette.
+38 SU.T2! Sunny leaves the bundle on the Doyles' back step, tucked under the porch: everything folded, ten pairs of small socks. He knitted the tenth to match. It took him all of last week.
+39 WA.FH A bell goes in room six. Walter gets there first. "Only the post, Mrs. Petrie," he says, and holds her hand till she's sure she's at the right address.
+40 LE.BY The cat walks down Leo's back, using him as stairs, and gets into his jacket by itself, where the haddock was.
+41 MA.T3 Mabel crosses her sevens, as always, and doesn't sign it. She's not made of stone. She's just not going to put it in writing that she isn't.
+42 BE.T1 Ten clocks done. Bea stands before the oven. It has been an hour wrong since March, and nobody's ever known how to change it. As of tonight it's right. She salutes it.
+43 IM.BY! Imre climbs the boatyard stairs on the sides of his feet and leaves a box outside the loft door. Walnut and coffee. He's written 45 on it, and then +1h.
+44 T.BY Below him, in the shadow of the shed, a boy with a cat down his jacket is waiting for the baker to go. Each of them would give a good deal not to be seen being nice.
+45 BE.T1! Bea fills a hot-water bottle, puts it in her mother's side of the bed, and leaves a note on the pillow: ALL CLOCKS DONE. YOU ARE ALLOWED TO LIE IN. I HAVE TOLD THEM.
+46 MA.FH! Mabel feeds a blue envelope through the letterbox at Fennel House and holds the flap so it doesn't snap. Then she stands on the step a moment, being bitten by nothing.
+47 LE.T1! Leo lifts the cat flap at the Castellans' and posts Admiral through it, head first. Upstairs, a girl who meant to stay awake has been asleep for ninety seconds.
+48 RO.RS! Roz has been typing on the bus's ticket machine all night: a ticket a song, with remarks. She pushes the whole ribbon of it through the radio station's door. It goes on for some time.
+49 FI.AL! Bed nine is dug, end to end. Fitz leans on the spade with his back steaming in the moonlight. He has no idea whose it is. It just looked like something he could finish.
+50 GI.RS! Gideon runs down one flight in his socks and posts a cassette into the hardware shop. He's written on it: For Percy. She's on this. No rush.
+51 FI.LN Back at the lane, Fitz sees his van sitting dark, and thinks, good, I turned the lights off. He'll think so for the rest of his life.
+52 NK.FE! Nkechi wipes the brush and holds up her lamp. PATIENCE. All eight letters, wet and white, and the river trying to read them from underneath.
+53 WA.FH! "1.50," writes Walter. "ALL ASLEEP INCL. NURSE." He finds the good blanket, puts it round June, and hangs up his cap on the way back to bed.
+54 PE.CH Percy climbs back up to his stopped clock, all hundred and three. He's been humming since the vestry. It takes him two flights to realise what: it's the tune they used to play before the tides.
+55 T.TR For a moment nearly everyone in Quillet is out, and on their way home, on nine different paths, each careful not to be heard by the others.
+56 FX.SQ The fox, in the middle of the square, sees all of them. She's never known a night like it. She tells nobody, which is also what they're all doing.
+57 ME.SQ Sixteen people, one hour. I followed each kindness to the next, to find where it started, and it goes all the way round. There isn't a first one.
+58 PE.CH Percy lays his hand on the pendulum. Down the hill the lights are going out, in no special order. "Right," he says. "As you were."
+59 T.CH That was the spare hour. It isn't on the timetable, and by breakfast nobody will mention theirs. Percy lets go, and the clock says its next word.

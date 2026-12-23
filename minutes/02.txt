@@ -1,0 +1,60 @@
+00 T.CH The tower clock strikes two. Everyone who's awake counts the strokes, to be sure of how many they're getting.
+01 GI.RS "Two o'clock," says Gideon. "The real one." He sounds different, and a retired schoolteacher in bed on the far bank wonders if he's got a cold.
+02 FI.T2 Fitz comes in smelling of earth. "Nice drive?" whispers Hana, who has ink on her nose. "Nice drive," whispers Fitz. Neither of them pursues it.
+03 IM.BK Imre puts the first dough together for the poppy seed rolls. They've never once come out like his grandmother's. He's made them every day for eleven years, like a man phoning a number.
+04 JU.FH June wakes with a crease across her cheek and the good blanket round her shoulders, and can't work out which resident she needs to be cross with.
+05 RO.BS Roz parks the bus at the depot, turns the key, and sits a moment in the ticking dark, being nobody's driver.
+06 PE.CH Percy starts down the tower. The clock sounds well. It always sounds best to him just as he's leaving, like a party.
+07 T.BY The cat's spot on the boat shed roof is still warm. A pigeon looks into it as an investment.
+08 SU.LA Sunny turns the BACK SOON sign round. Nobody's been. He notices one tile of wet footprint by the lost property basket, and mops it.
+09 WA.FH Walter is asleep, and this time he isn't doing it for anybody.
+10 OD.QC Odile gets back into bed with cold feet and puts the letter from the council under the biscuit tin, where it can learn some manners.
+11 T.T1 Admiral makes an inspection of the Castellans' house. His bowl is where he left it. Standards have been maintained.
+12 LE.CF Leo washes his jacket in his aunt's bath, at two in the morning, as quietly as that can be done, which isn't very.
+13 GI.RS Gideon plays four songs in a row without speaking. He wouldn't be able to tell you which.
+14 RO.TR Roz walks home up Tanner's Row under the light that flickers. It does it in time to her steps for a bit, then loses its place.
+15 MA.T3 Mabel gets into bed and is surprised by it. It's a perfectly decent bed.
+16 FX.BK The fox stops at the bakery's back door, where there's a dish. The baker says he doesn't feed her, and she says nothing, so they've got their stories straight.
+17 NK.BY Nkechi comes up the boatyard stairs in the dark, tired in a way she's forgotten the name of, and steps straight over a cake box without seeing it.
+18 CO.VI Constance hangs up her coat and looks at her sermon. It has fines all over it. She starts a clean page.
+19 T.RV The ferry sits on its cable with its new name drying. In this cold, enamel takes six hours. The river has the sense not to splash.
+20 RO.T1 Roz lets herself in, steps over the cat, and gets halfway up the stairs. She's too tired to notice there's a cat.
+21 HA.T2 Hana lies down fully dressed next to Fitz, who lies down fully dressed. Ines, in clean pyjamas, is the only one of them who's done this properly.
+22 TO.T4 Tove puts her needles back in the tin in order of size, and then, to be reckless, leaves the tin on the table.
+23 RO.T1 The clock in the hall is right. So is the one in the kitchen. Roz looks at the oven, which has never been right, and it says 2:23, and she holds on to the counter for a second.
+24 RO.T1! Her side of the bed is warm. There's a note on the pillow, in capitals. Roz reads that she's allowed to lie in, and does as she's told, boots and all.
+25 PE.HW Percy lets himself in through the back of the shop, so he doesn't see the front doormat. He goes to bed one side of the double bed, as usual.
+26 T.LA A moth goes round and round in the light of the laundrette, on a slow wash.
+27 GI.RS Gideon says, "I found something tonight in the box," and then, "Another time," and puts on a brass band.
+28 IM.BK Imre covers the dough with a cloth. The card says to leave it for a little patience, "egy kis türelem", and he has always thought: a little, how little? Ten minutes, he's been giving it.
+29 T.TR All the lights on Tanner's Row are out but one, and that one keeps changing its mind.
+30 MA.T3 Mabel sleeps. She'd tell you she was resting her eyes. Her eyes look very rested.
+31 IM.BK! Imre goes to sweep the front of the shop and finds the note. He reads it standing. He reads the card in the window. "Óra," he says. An hour. All this time his grandmother had been asking for an hour.
+32 IM.BK Imre sits down on a sack of flour. He takes his hands off the dough, and puts them on his knees, and doesn't know what to do with them.
+33 IM.BK He's not a patient man. He looks at the cloth. The cloth rises, he'd swear to it, by the width of a hair.
+34 LE.CF Leo falls asleep with his hair wet and four neat scratches down his back, and the feeling he's left something somewhere, and that it's all right.
+35 T.RV A mile upriver the salt water gives up and the fresh takes over. There's no sign or anything. The eels all know.
+36 JU.FH June does her round. Mrs. Petrie is awake and very happy. "The post's been," she says.
+37 T.HW On the mat inside the front door of the hardware shop there's a cassette. It'll be there till someone comes. It's good at that.
+38 SU.LA Sunny turns off all but one of the lights and sits by machine two, the quiet one, and thinks about what rhymes with "fluff", and is ashamed of himself.
+39 FX.QY The fox walks along the quay wall with one foot exactly in front of the other, though there's no one there to impress. She's impressed.
+40 GI.RS A quarter of Gideon's record collection was left to him by people who died. He plays from that quarter now. They had good taste, or at any rate they had records.
+41 T.QC Odile dreams that the river has been drained and there's a queue of people waiting to cross it anyway, holding the right change.
+42 T.T1 Bea dreams about a cat. In the morning she won't remember, and by then it won't matter.
+43 IM.BK Forty-eight more minutes. Imre washes a bowl that was clean.
+44 CO.VI Constance writes, "Most of what holds us up we never see." She looks at that. It seems to have come from outside. She keeps it.
+45 T.SQ Frost starts on the statue at the hat and works down.
+46 CO.VI Constance goes up to bed, leaving the lamp on by mistake, so that anyone crossing the hill at this hour would feel seen to.
+47 T.T3 In Mabel's kitchen there's a pad of blue paper with the ghost of a letter pressed into the top sheet. "...waited at the gate", it says, if you hold it to the light.
+48 WA.FH Walter dreams of number eleven, Tanner's Row. In the dream, the dog brings him the letters.
+49 IM.BK Imre remembers his grandmother sitting. He'd thought she was tired. She used to put the cloth on the bowl, and sit down by it, and look out at the road, and be, for an hour, no use to anyone.
+50 GI.RS "Ten to three," says Gideon. "If you're up, I'm sorry, or congratulations."
+51 T.PI Out on the football pitch, the frost is putting in the lines that the council didn't.
+52 NK.BY Nkechi lies awake on her back, but it's a different sort of awake. There's a white word on the inside of her eyelids.
+53 JU.FH June does the medicine count, then does it again for the pleasure of its being right.
+54 T.CH In the church, a lectern stands on four legs. It's got the whole night to get used to it.
+55 SU.LA Sunny goes up to bed over the laundrette. Behind him the last dryer ticks as it cools, like something about to say something.
+56 HR.RV The heron has moved. You'll have to take my word for it.
+57 IM.BK Half an hour in, Imre notices that he can hear the river from here. He's worked in this room eleven years.
+58 T.T2 Three people are asleep at number two, all at once. It lasts nine minutes, and it's magnificent.
+59 GI.RS Gideon takes the Tides reel off the machine and puts it back in its tin, and puts the tin not in the damp box but on the shelf by the window, where it'll get the sun.

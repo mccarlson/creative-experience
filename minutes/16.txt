@@ -1,0 +1,60 @@
+00 T.CH The clock strikes four, and down on Tanner's Row a letterbox opens, and holds, and closes without a snap.
+01 MA.T3 Mabel hears it land. She has a good look at the ceiling. It's the same one she was complaining to at half past midnight.
+02 WA.TR "Aren't you going to knock?" whispers Leo. "Never knock," says Walter. "It's their letter. You've got to let them have it by themselves."
+03 MA.T3 It's in capitals, dead level. MRS. M. ACHTERBERG, 3 TANNER'S ROW. And in the corner, where the stamp would be, he's drawn one. It's got a gate on it.
+04 MA.T3 "Dear Mrs. Achterberg. Thank you for yours. I remember your gate. It wanted oiling and I was glad it did."
+05 MA.T3 "You read that letter in 1961 standing up. I've always wanted to tell you, I'd have waited till dark." Mabel reads it standing up.
+06 WA.TR Outside, he's waiting at the gate. He's got one hand on it. He's ninety-one, and he's in no hurry at all.
+07 LE.TR Leo turns round and takes a great interest in a drain.
+08 MA.T3 The door opens. "You'd better come in," says Mabel. "You're letting all the street hear you breathe."
+09 T.T3 There are two cups on the table at number three. She'd put them out before she sat down.
+10 LE.TR Leo sits on the wall, next to an empty wheelchair, in the last of the sun. He gets out his phone and writes: "June. I got it. The interview. What you wrote. I don't know what to say." He sends it, which is what he was saying.
+11 JU.LB June's phone buzzes on the draining board. She dries her hands first. Then she reads it, and then she's got to dry them again.
+12 JU.LB "Be yourself," June types. "But iron a shirt."
+13 T.RV The tide's well out, and the light's coming in along the mud, and the whole thing's gone pink and silver like the inside of a fish.
+14 GI.RS Gideon goes down to the shop, and the bell rings over the door, and there's Percy, and neither of them can think what it is they were going to say.
+15 PE.HW "How much do I owe you for the cassette?" says Percy. "It's yours," says Gideon. "She's yours." Percy nods several times. He puts a tin of three-in-one into Gideon's hand.
+16 GI.RS Back upstairs, Gideon oils the studio chair, which has squeaked on air for six years. He sits. He leans. Nothing. He'd wondered why his listeners always wrote about the mouse.
+17 PE.HW Percy hadn't meant to say it, but he's said it now, up the stairs. "What time d'you start?" "Midnight," calls Gideon. "I'm usually up," says Percy.
+18 T.TR There's a smell of somebody's bonfire. It's somebody who said that he wouldn't.
+19 HA.T2 Hana finds a pumpkin on the step. "Did you...?" says Hana. "No," says Fitz, truthfully, and she gives him such a look.
+20 CO.VI Constance lets herself in at the vicarage. "I've left that lamp on," she says. She goes to turn it off, looks out at the hill going dark, and doesn't.
+21 BE.SQ Bea's interviewing the statue. She's got to be thorough. "WHO DID SO MUCH FOR," she reads. "For who?" She writes down: won't say.
+22 OD.FE A long low sun, a long low river. Odile's shadow goes all the way across. It could collect the fares on the other side.
+23 SU.LA Sunny's managed four holes and a knot. It's a terrible little book. It's got nothing in it. He holds it up to the light and he's as pleased as anything.
+24 T.PI The crows come back to the crossbar, budge up, and settle down. They'd call it a good result.
+25 NK.FL Nkechi stands at the landing on the far bank, to go home. The lights are starting over there. One, and then one, and then three. She'd like to run at it with a brush.
+26 RO.BS The bus's headlights come on. Roz hadn't touched them. No, she had. That's how long she's been doing it.
+27 T.LB Tove's turned off all the lights but the little green man. "Good night," she says. He's leaving. He's always leaving. She thinks tonight he looks like he's going to a party.
+28 IM.BK Imre wakes for a glass of water. There's a gold square on the bedroom wall, with a gull's shadow in it. He watches till the gull goes.
+29 NK.FE "Good walk?" says Odile. "I saw it from the other side," says Nkechi. "Ah," says Odile. "That's what it's for."
+30 NK.FE They're halfway over when Odile says, "They want me to stop. The council. There was a letter." Nkechi looks at the bow. "I used the good enamel," she says. "It's guaranteed for twenty years."
+31 OD.FE Odile starts laughing, and it's a while before either of them's any use with the ropes.
+32 WA.T3 "One more cup," says Mabel, "and then he'll have to take you back, that lad, before you set." "I've set," says Walter.
+33 T.FL The cow's lit up from the side like a monument.
+34 LE.T3 Leo's been brought in off the wall and given a slice of something. "What size are your feet?" says Mabel, out of habit.
+35 FI.T2 Fitz has a hot-water bottle in the small of his back. It's what she'd told him to do. How did she know it was low down?
+36 T.AL The last of the sun's up at the allotments. It goes along the beds, one after another, and stays a bit at nine.
+37 T.SQ Somebody's washing the square's one telephone box. It hasn't got a telephone in it. It's got a fern in it.
+38 GI.RS Gideon looks up the number of the bus depot, and then doesn't ring it. He's got a better idea.
+39 JU.LB June irons her uniform. She's got a small parcel on the table, and she's trying to get the paper to look as though it hadn't been any trouble.
+40 T.QY The gulls go over, high up, all in one direction, with the light still on them after it's left the rest of us.
+41 LE.TR They go back up the hill, with Walter in the chair this time. "It's not that I need it," he says. "No," says Leo. "It's so I can look back," says Walter. Leo turns him round, and pulls.
+42 WA.TR She's at the gate. She isn't waving. She's swinging it a bit, to and fro. Squeak, it goes. Squeak.
+43 HA.T2 Bath time at number two. There's more water outside the bath than in it.
+44 IN.T2 The water holds Ines up. She's hardly doing a thing. She looks at her mother, to see if she's seeing this.
+45 OD.FE Two crossings left. Odile polishes the bell. It doesn't need it. That's when it's nicest.
+46 T.TR The flickering streetlight comes on early, then goes off, then on. It's always been so nervous about this bit.
+47 PE.HW Percy cashes up. Eleven buckets, two hinges, one tin given, one tape played nineteen times. It's been his best Sunday for years.
+48 T.CH Up on the tower, there's gold on the clock face, on the pigeon, on the hand that's climbing.
+49 NK.BY Nkechi goes up her stairs two at a time, with her coat still on, and starts putting in the windows.
+50 CO.CH Constance goes round behind the lectern, gets down on her knees, and looks at the bit of oak again. In the dust next to it there's half a palm print, and a drop of three-in-one.
+51 CO.CH She's never known but one man in Quillet who smells of three-in-one. He's told her every Christmas that he only comes for the clock.
+52 T.RV Sunset. The river takes it all in, every bit, and does nothing with it, and lets it go.
+53 BE.SQ Bea closes her notebook. It's got too dark to read clues. It's nearly five. There's a chip shop that opens at five, though, and she's got a chip in an envelope.
+54 T.BY The boats have got blue shadows and pink keels. For about a minute and a half, the nearly finished one looks finished.
+55 LE.FH "Same time next week?" says Leo, at Fennel House. "It'll depend on the post," says Walter.
+56 JU.LB Four fifty-six, and it's dark at the edges. June puts the big light on, and then thinks, no, and puts on the small one.
+57 T.TR Curtains. Odd side first.
+58 HR.RV The heron's still out there, up to its knees in the last of the pink. I've been watching it all day. I still couldn't tell you a thing about it.
+59 LE.CF Leo ties his apron on and lights the fryer. The fat goes from white, to clear, to gold.

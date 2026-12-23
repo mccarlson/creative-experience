@@ -1,0 +1,60 @@
+00 T.CH Seven o'clock. The evening gets its shoes off.
+01 RO.TR Roz walks home up the Row in her uniform, under the light that flickers, and tonight, if you'd believe it, they stay in step.
+02 BE.T1 Bea hears the key and is down the stairs before it's finished turning.
+03 OD.QC Page two. Odile hadn't thought there was going to be a page two.
+04 T.CF There's one battered sausage left. Three people in the queue have noticed. Nobody's said anything yet.
+05 FI.T2 Fitz has a baby asleep on his chest and his dinner on a chair just out of reach. He's never been so happy or so hungry.
+06 RO.T1 "Tell me everything," says Roz. "I can't," says Bea, "I promised." "Tell me everything else, then." It takes until twenty to eight.
+07 TO.T4 There's a scrape at Tove's letterbox. By the time that she gets there the street's empty, with just a smell of clean towels going away down it.
+08 TO.T4 There's a book on the mat. It's made from a cereal box. The stitching goes in and out like someone looking for their glasses.
+09 TO.T4 All of the pages are blank, but the first one. It says: "This one's for yours."
+10 TO.T4 Tove has got a drawer. No one's ever asked her about it. She stands in the hall and holds the terrible little book, and looks along at the drawer.
+11 SU.TR Sunny goes back down the Row with his hands in his pockets, walking like someone who hasn't just run.
+12 IM.BK Imre eats a sandwich in bed. It's one of the small rewards of living alone. He'd noticed that he used to list more of them.
+13 T.SQ Somebody's come out to walk round the statue with a phone, to look it up. It doesn't say. No one knows who he was. The nearest it's got is "a benefactor".
+14 WA.FH Walter's teaching June to tell a bill from a birthday by the sound it makes on the mat.
+15 LE.CF "Halves?" says the first man in the queue to the second. The third one coughs. "Thirds," says Leo, and gets the knife.
+16 T.RV There's a bit more water than there was. It's coming in over the mud with hardly a sound, holding the moon out in front of it.
+17 PE.HW Percy boils an egg. Then he puts the other one back in the box, for tomorrow. It's not a big thing. He just wasn't very hungry for two.
+18 CO.VI Constance eats soup out of a mug and tries to remember any of what she'd believed at seventeen. Chiefly that she'd be tall.
+19 HA.T2 "Tuesdays," says Hana aloud, to see what it does to the room.
+20 FI.T2 "Tuesdays what?" says Fitz. She tells him. He gets up so fast that he forgets he's got a back, and then it reminds him, and he does the rest of the hug at an angle.
+21 GI.RS Gideon's cleaning the studio window, on the inside, in the dark. It's got six years on it. The town comes up like a print.
+22 FX.CF The fox sits at the mouth of the alley by the chip shop, with her tail round her feet, like someone with a booking.
+23 T.T3 In the radio play they've got the vicar in the library, and he's confessed. Someone at number three says "Ha!" so loudly that the cat next door gets down off the wall.
+24 BE.T1 "And there's this," says Bea, and she shows her mother a map, with a small door drawn on it. "What's in there?" says Roz. "People being nice," says Bea, "and running away."
+25 RO.T1 Roz thinks of forty foot of bus ticket, and says nothing, and scratches the cat.
+26 NK.BY Nkechi's got as far as the quay. In the picture there's a boat at the bottom, very small. She does the name with one hair of the brush. No one's ever going to be able to read it.
+27 T.QY A couple on the bench are having the kind of row that's mostly about where to put the sofa. They're sitting very close together to have it.
+28 MA.T3 Mabel's got her oil can out from under the sink. She looks at it. She puts it back again.
+29 T.T3 It's good to have a gate that says something.
+30 IM.BK Imre puts out the lamp. He's got the shape of a card on the inside of his eyes, and a voice he hasn't heard since he was nine, saying: sit.
+31 OD.QC Odile's signed it. "Yours, from the river, O. Marsh (Ferry)." She's never been so rude so politely. She licks the envelope like she means it.
+32 JU.FH June does up her top button. In twenty-eight minutes she'll be the night nurse. For now she's a woman eating a biscuit with her friend.
+33 T.LA The laundrette's emptied. All that's left is a warm sort of silence, with fluff in it.
+34 SU.LA Sunny fills in the card for the corkboard. He's halfway through not signing it when he stops, and looks at the door, and puts a very, very small S.
+35 T.PI Moonlight on the football pitch, and nothing on it but the lines. From up here you can see it's more of a kite.
+36 HR.FL The heron's asleep. Or it's being a post. I've been fooled before.
+37 LE.CF A little boy wants to know if the fish minded. Leo comes round the counter and crouches down, and gives it some proper thought. It takes five minutes. The queue waits.
+38 T.CF "That lad," somebody says, further back, "ought to be a doctor or something."
+39 TO.T4 Tove's opened the drawer.
+40 T.T1 There's a bath running at number one, and somebody's singing in it, and somebody's shouting the words through the door because they're wrong.
+41 GI.RS Gideon's got a list, and a mug, and a clean window. It's four hours and nineteen minutes till he's on. He's never been early for himself before.
+42 T.HW A cassette player's on the kitchen table over the hardware shop, next to the salt. It's just there. Like the salt.
+43 PE.HW Percy fills his flask, looks at the clock, and tips it back into the pot. It'd be cold by midnight. He'll make it fresh.
+44 T.RV The moon's come up off the water and got smaller and whiter, and is getting on with it.
+45 CO.VI Someone's at the vicarage door. "I don't want anything," they say. "I saw the light on." "That's what it's for," says Constance, who's just found that out.
+46 IN.T2 There's a new sound: it's rain on the roof, only it's not raining, it's Dad's heart. She's heard it before. She knew it from the other side.
+47 T.TR Bins. The Row puts them out, one after another, each of them waiting for somebody else to confirm that it's blue this week.
+48 FI.T2 "It's green this week," says Fitz to the whole street. Nobody's ever sounded so sure. Twelve people go back in and swap.
+49 T.TR It's blue.
+50 JU.FH June goes round to say hello before the lights go down. "Is she in?" says Mr. Osei. "Just rounding the point," says June. "You'll see her in the morning."
+51 WA.FH Walter gives his badge a polish with his cuff.
+52 NK.BY Nkechi's hungry. She eats cake standing up, with the brush still going, and gets a small amount of Quillet on the icing.
+53 HA.T2 The dishes are done, in that they're in the water.
+54 T.VI There's a tenth cup on the vicarage draining board.
+55 FX.CF A bit of haddock comes out of the chip shop's back door, wrapped, as if by accident. The fox doesn't like to run. She walks it off quickly.
+56 BE.T1 Bea's in her pyjamas, and she's reading 599, Mammals. "It says they can find their own way home," she says. "Usually," she reads. "Usually."
+57 T.BY The gull on the loft skylight has got a yellow square to stand on. Its feet have never been so well lit.
+58 T.FH Two minutes to eight at Fennel House. Coats are coming in cold, and coats are going out. In between, everyone's name gets said.
+59 JU.FH June pins her watch on, and changes her shoes for the soft ones.

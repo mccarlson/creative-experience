@@ -1,0 +1,60 @@
+00 T.CH Six o'clock. If you're anywhere in Quillet with a window, you've now got a moon.
+01 OD.QC "Dear Sirs," writes Odile. She hasn't got any further than that by the time that she's finished the biscuit, but it's a very firm "Dear Sirs".
+02 T.TR The man with the clean trousers is an hour early for his date. She opens the door. She's an hour early as well. Neither of them had thought to change the bedroom clock.
+03 LE.CF Leo's got a rhythm on now. Scoop, shake, salt, wrap. He's thinking about shirts.
+04 JU.FH "You're not on till eight," they tell June at Fennel House. "I'm not here," says June. "I'm visiting."
+05 JU.FH She sits down by the jigsaw. Walter goes on looking at it. "The harbour's coming on," says June. "I had help," says Walter.
+06 JU.FH June slides a small parcel over the table, on top of the sky. "What's this?" says Walter. "No idea," says June. "It was on the mat."
+07 WA.FH It's a badge. It's the proper kind, with a pin. It says W. PYM, and below that it says NIGHT STAFF.
+08 WA.FH "There's been some mistake," says Walter, and he's putting it on.
+09 NK.BK Nkechi and Imre have got on to what's wrong with bakeries, signs, brothers, damp, and the moon. The moon's got off lightly.
+10 T.RV The seals are back on their sandbar, silver side up.
+11 SU.LA Seven people in the laundrette. They're not all together. They just all happen to have stopped talking and be watching the same sock.
+12 HA.T2 Fitz has made dinner. It's potatoes. That's the whole of the recipe. Hana says it's the best thing she's eaten all day, and then has to look away.
+13 RO.BS Roz's last loop but one. The owl's been round this town, by her reckoning, eleven thousand times. It still looks surprised.
+14 CO.CH Constance is lighting the church for evensong: four candles, two heaters, and one bulb which will do as it pleases.
+15 PE.CH Percy's outside the church with a tie on. He's looking up at the clock in case anyone asks. It's right. He knows it's right.
+16 PE.CH He checks it against his watch again.
+17 T.CH The dog's arrived for evensong. He's brought Mr. Aldous.
+18 GI.RS The man at the radio station's putting on his coat, with nine inches of paper folded small in the pocket.
+19 T.T3 On Mabel's mantelpiece there's an envelope with a gate drawn on it. It's standing where the clock used to stand. The clock's been asked to budge up.
+20 MA.T3 Mabel listens to the radio play with half an ear. She thinks the vicar did it.
+21 PE.CH Percy goes in by the big door. He's always used the little one. It's a lot of church, from this end.
+22 CO.CH Constance sees him sit down at the back, by the radiator, with his hands on his knees. She's got the sense to go on looking for her page.
+23 T.CH There are five for evensong, six if you count the dog. Last week it was three. It's a sixty-seven per cent increase.
+24 IM.BK "I start at two," says Imre. "I should sleep." He puts the kettle on.
+25 BE.T1 Bea's doing her homework. The question's "What did you do at the weekend?" There are four lines to write it on.
+26 BE.T1 She writes, "I found out what happened to my cat, but I promised not to say," and that's two and a half lines, so she draws the cat.
+27 OD.QC "Dear Sirs, thank you for your letter regarding my plans." Odile looks out of the window. The ferry's sitting down there in the moonlight with its name on. "I plan to go to the other side," she writes, "and then to come back."
+28 OD.QC She's delighted with that. She has another biscuit.
+29 T.QY There's no wind at all. The masts have stopped. The whole harbour's holding still, as if for a photograph.
+30 CO.CH "Good evening," says Constance. "I'd got something written. I think I'll just say thank you, for things done in the night. And then we could sit for a bit."
+31 PE.CH Percy looks at his shoes.
+32 T.CH They sit for a bit. The heater ticks. The clock up above goes on with its carrot. The dog sighs, for all of them.
+33 CO.CH Constance leans on the lectern, with her whole weight, on both elbows, like someone leaning on a gate. She looks down the length of the church at him. It doesn't move.
+34 PE.CH Percy nods, about a quarter of an inch. It's how you'd nod at a joint that had held.
+35 GI.BS Gideon stands at the bus stop in the square. He never takes the bus. He lives where he works. He's nervous about getting the etiquette right.
+36 T.RV Low water's nearly here. The mud's shining like the back of a spoon.
+37 T.RV And there it stops again, down at the bottom, with the moon standing in what's left.
+38 RO.BS Roz opens the doors at the square, and there's a young man she's never seen in her life, and she knows him the minute he says "Hello".
+39 GI.BS "Single, please," says Gideon. "Where to?" says Roz. He'd not thought. "Just round," he says.
+40 RO.BS She prints him a ticket. He's looking at how it comes out of the machine. He's got a look on his face like a man who's seeing where milk comes from.
+41 GI.BS Gideon sits right behind her. For two stops he can't say a thing. He talks for four hours every night to nobody at all, and now look at him.
+42 T.BS The knitted owl can see them both in the mirror. It's never been so tense.
+43 RO.BS "It was too much flute," says Roz, watching the road.
+44 GI.BS "It was," says Gideon. "It was far too much flute." He reaches round, and puts the paper down by the ticket machine, and goes and sits at the back, and looks out of the window all the way round the town, grinning like a pumpkin.
+45 LE.CF There's a lull. Leo leans on the counter, and turns to the mirror behind the pickled eggs. "I'm a good listener," he tells it. "I'm good with heights."
+46 HA.T2 Hana rocks the cot with one foot and types with one finger. "I could do Tuesdays," she writes. She's holding her breath. "Tuesdays," says the reply, "would be a gift."
+47 CO.CH After the service Constance shakes hands at the door. "That lectern's settled down," she says. "Damp," says Percy. "It'll be the damp." "I thought it might be," she says. "It smells of three-in-one."
+48 PE.CH He's gone scarlet right up to the hair. "Same time next week?" says Constance. "I've got the clock to see to," says Percy. "In any case."
+49 SU.LA The poem's about the rain coming in with nine people. It hasn't got an end. He leaves a space for one.
+50 T.SQ The dog comes home through the square, and looks up at the statue for a satsuma, and there's a sandwich. It's turned into that kind of town.
+51 JU.FH "Did you know," June says to Walter, "that you're not actually allowed to answer the bells?" "I never answered them," says Walter. "I just happened to be passing."
+52 T.TR Behind every curtain on the Row there's the blue flicker of the same detective, about to get it wrong.
+53 MA.T3 "It's the vicar," says Mabel.
+54 NK.BY Nkechi's walked home along the wall with her arms out, just like the fox. Up in the loft the painting's waiting with its lights on.
+55 RO.BS Roz waits until the depot. Then she unfolds nine inches of paper under the cab light. "DEAR DRIVER," it says. "I WAS GOING TO STOP. I'M NOT NOW."
+56 RO.BS "P.S. THE HEADLIGHTS COUNT."
+57 RO.BS Roz tears off the end of the ticket roll, writes GOOD on it, and then thinks a bit and hangs it round the owl.
+58 T.VI The wind's just getting up again. It comes up from the river, as if it'd gone down to check on something.
+59 IM.BK Imre sets his clock for half past one. He holds it a moment longer. One half past one this time. He'd got rather fond of having the two.

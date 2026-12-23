@@ -1,0 +1,60 @@
+00 T.FE Seven o'clock, first crossing. The ferry leaves Quillet with no passengers and a new name, and the fog opens just enough to let it by.
+01 IM.BK "What have you done to these?" says Mr. Aldous, of the poppy seed rolls. "Nothing," says Imre. "For an hour." Mr. Aldous buys six.
+02 JU.FH June hands over the keys, the pills, the log and the matter of Mr. Osei's ship, and becomes, by law, a person who can go home.
+03 OD.FE Halfway over, there's no bank in front and no bank behind. Odile's always liked this bit. For two minutes no one can send her a letter.
+04 BE.T1 Bea wakes up. There's something on her feet. It's too warm for a suitcase.
+05 BE.T1! Admiral opens one eye. Bea doesn't scream, because it would wake her mother. She lies down flat next to him with her face in his side, and doesn't scream there, for some time.
+06 BE.T1 He's back. He's thin, and he's home, and he smells quite strongly of haddock.
+07 T.FL Three passengers board at the far bank. "Lovely morning," says one, into a solid white wall. He's not wrong, he's early.
+08 JU.SQ June walks home through the square with her shoes undone. Her sandwich box is empty. She keeps noticing how little it weighs.
+09 WA.FH Walter's asked for breakfast at his window. He'd like to see who comes up the path. He always likes to see who comes up the path.
+10 MA.T3 Mabel wraps up two dozen garlic cloves in a tea towel. She'll not get the bed dug, not with this back, but she can go up and look at it reproachfully.
+11 CO.VI Constance eats toast in her surplice, over the sink, at a slant.
+12 T.TR Tanner's Row opens its curtains one house at a time, odd side first, like a slow hand of cards.
+13 BE.T1 "Where have you been?" Bea asks the cat. The cat washes a paw. It's a full answer, if you know him.
+14 IM.BK The queue is out the door, and it's quiet. People take one bite on the step, and then just stand there on the step with it.
+15 T.BK There are nine people outside the bakery not talking to each other in a way that's closer than talking.
+16 OD.FE "Someone's done your name," says a passenger. "Someone has," says Odile.
+17 SU.LA Sunny wakes with a word printed backwards on his cheek.
+18 T.CH The fog's down off the church tower now. It's got as far as the vicarage hedge and is taking its time over the hedge.
+19 JU.LB June climbs up to her room over the library, sets no alarm, and draws the curtains on a day she's got no further use for.
+20 BE.T1 Bea takes the list off the wall. She writes at the bottom: HERE.
+21 FI.T2 Fitz bends down to do up his laces, and stays there for a while, and does up the other one while he's in the area.
+22 T.RV The river's coming back in over the mud, filling in the seagull prints one at a time like someone doing a form.
+23 GI.RS Gideon's phone buzzes with a message from his mother. He's asleep under six years of someone's opinions and doesn't stir.
+24 HA.T2 "Your boots," says Hana, "have been to the allotments." "They get about," says Fitz.
+25 PE.HW Percy winds the kitchen clock, the hall clock and the clock on the landing. On the landing he does it left-handed. It was always her one.
+26 MA.T3 Mabel finds the blue pad on the kitchen table with its top sheet gone, and puts it quickly in a drawer, as though it might tell her what she'd said.
+27 IM.BK Someone has asked Imre how he gets the rolls like that, and he's told them. "Everything's the same. Only I stopped."
+28 T.PI The groundsman has come out to paint the lines. He can see the line and he can see the brush. He's got no idea about the rest of the pitch.
+29 BE.T1 Bea is smelling the cat scientifically, in sections.
+30 TO.T4 Tove's alarm goes off. She has a paper cut and a needle prick, and a feeling of having got away with something. She makes her bed round herself.
+31 T.SQ In the square the fog's thinned enough to give the statue his outline back. He's standing in it like a man testing a bath.
+32 OD.FE On the third crossing, Odile catches herself whistling. She stops. She looks at the dial, as though the engine might have been doing it.
+33 CO.VI Constance reads her sermon to the toaster. The line about what holds us up still seems to have got in from somewhere else. The toaster has no view.
+34 T.BY There's a gull still on the skylight at the boatyard loft. It would like it recorded that it has been here for two hours.
+35 NK.BY Nkechi wakes up slowly, in stages, like a photograph. There's light on the ceiling. She can't think what the time is. She can't think of the last time she couldn't.
+36 NK.BY Four hours and thirty-four minutes. Nkechi counts it again on her fingers, and finds that three of them are white.
+37 T.TR Number two's front door opens, and a bag of rubbish comes out, attached to a man who's walking like a question mark.
+38 NK.BY She's forty-five today. She'd meant not to notice. She goes to let in some air.
+39 T.BY A walnut cake, if left in a box in cold air for six hours, gets better. Bakers know this. Everybody else just thinks they were lucky.
+40 NK.BY! There's a box outside the loft door. The cake inside says 45, and then, smaller, +1h. Nkechi sits down on the top stair, in one boot, with the box on her knees and the whole white morning in front of her.
+41 NK.BY She's told one person in this entire town. A year ago, with her mouth full.
+42 WA.FH A breakfast tray is set down at Walter's window. Porridge, tea. "And this was on the mat," says the girl who's brought it. "No stamp."
+43 WA.FH Walter looks at the front of the envelope for a long time before he touches it. Blue. Hand delivered. On a Sunday.
+44 WA.FH He knows the hand before he's found his glasses. Thirty-eight years. He knows everybody's hand. There's only one person in Quillet puts a bar through a seven like she's crossing it off.
+45 WA.FH! "Dear Mr. Pym. You brought other people's letters to my gate for thirty-eight years, and it occurs to me that no one ever brought you one." Walter reads on. His porridge goes cold and he doesn't notice the porridge.
+46 NK.BY Nkechi has cake for breakfast with a palette knife, by the window, watching the fog come off the ferry.
+47 NK.BY There's her name. Well, its name. From up here, you can read it easily. The I's a bit wide in the foot, but it was dark, and she was upside down.
+48 WA.FH "It seems to me a man might get tired of being only the way things came. So this one is for you, and stops with you." He folds it on its own folds. He unfolds it again.
+49 WA.FH "Good news?" asks the girl, taking the tray. "It's private," says Walter Pym, for the first time in his career about something of his own.
+50 T.RV The fog on the river has torn into strips, and between the strips it's blue.
+51 RO.T1 Roz is still lying in. She woke up once, remembered she was allowed, and went back down like a diver.
+52 OD.FE A cyclist asks Odile who Patience is. "She's just turned up," says Odile.
+53 SU.LA Sunny does his porridge, his shoes and his hair, in that order, and comes down through the smell of soap to work.
+54 T.SQ The church bell for the early service is rung by a man called Dennis, who comes for the bell.
+55 HA.T2 Hana looks at the ink on her nose in the bathroom mirror. It's been there for six hours. Fitz had said nothing. She thinks about what else he might not be mentioning.
+56 T.FL Behind the station the sun has come up out of the fog like something being handed over a counter.
+57 BE.T1 Bea writes a new heading: WHERE HE WAS. Under it she puts: 1. fish.
+58 MA.TR Mabel sets off up to the allotments with a stick, a tea towel of garlic and a face for the ditch.
+59 WA.FH Walter asks for some paper. "What sort?" they say. "The good sort," says Walter. "I'm replying."

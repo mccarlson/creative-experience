@@ -1,0 +1,60 @@
+00 T.CH One o'clock. High water. For a moment nothing in Quillet is going up or down.
+01 GI.RS Gideon plays a record with a scratch in it because he thinks of the scratch as percussion, and of himself as a minority.
+02 JU.FH June has got to her second bite. She regards the third with ambition.
+03 HA.T2 Hana finds that if she hums one low note, Ines stops crying to work out where it's coming from.
+04 OD.QC Odile's tea is the colour of the ferry's deck. She has never told anyone that this is how she judges tea.
+05 LE.QY Leo sits on the quay with his feet over the water and his haddock on his knee, smelling like the whole of a Friday.
+06 TO.T4 Tove has been copying poems off the laundrette noticeboard for two years. They're never signed. She recognised the handwriting from the prices.
+07 CO.VI Constance puts the kettle on so that something in the vicarage will come to the boil.
+08 T.RV The tide turns. There's no sound to it. The moored boats just begin, one by one, to face the other way.
+09 PE.CH Percy reaches the clock room. The mechanism is the size of a bed and sounds like someone patiently chopping one endless carrot.
+10 RO.BS Roz pulls out for the ten past one, last run of the night, with no one aboard except the smell of someone's chips.
+11 SU.LA Sunny pairs the baby socks from the Doyles' abandoned load. Nine pairs and one over. He looks at the one over for some time.
+12 MA.T3 Mabel gets up, because lying down is only standing up done badly.
+13 NK.BY There are eleven tins of enamel on Nkechi's shelf. The white one has just enough left in it to be a nuisance.
+14 WA.FH Walter gives up pretending to sleep and starts pretending to read, which needs the lamp but is otherwise similar.
+15 GI.RS "One fifteen," says Gideon. "You'll be getting this one again later." He's pleased with that. He looks out of the window for a laugh.
+16 FX.TR The fox trots the length of Tanner's Row down the exact middle of the road, like someone who has read the deeds.
+17 BE.T1 Bea has made a list called WHERE HE IS NOT. It has twenty-six entries, and she feels it's getting somewhere.
+18 T.BK In the bakery window, between the prices, there's a photo of a stained recipe card and a note: CAN ANYBODY READ THIS WORD? It's been there since April.
+19 JU.FH June finds Mr. Osei out of bed, looking for his ship. She tells him it's in at six, and he lets himself be walked back.
+20 OD.QC Odile takes the letter out of the drawer. It says they're "keen to discuss her plans". She has a plan for the letter, but the stove's gone out.
+21 FI.T2 Fitz has now been awake so long he's come out the other side, where it's quiet and everything has a faint outline.
+22 CO.VI Constance gets as far as "Patience is not the same as waiting", and is so relieved to have a sentence that she goes to look for a biscuit.
+23 IN.T2 Ines looks at her father. She's looked at him before, but this time she takes notes.
+24 T.HW There's a drawer in the hardware shop labelled SCREWS (GOOD) and another labelled SCREWS (OTHER). Customers are only shown the second when they've earned it.
+25 PE.CH Percy pours himself tea by torchlight and listens to the clock. He could tell you its mood. It's a bit smug tonight.
+26 LE.QY Leo throws a chip to the river out of politeness.
+27 NK.BY Nkechi stands at the loft window. Below, on its cable, sits the ferry. She can read the name from here, or what's left: PAT EN E.
+28 T.FE The ferry was christened Patience and has been losing letters since 2009. Strangers assume it's called after someone named Pat.
+29 HA.T2 "Swap," says Hana. "We swapped," says Fitz. They stand and try to work out who's holding the baby. It's Hana.
+30 IM.BK The alarm goes off above the bakery. Imre puts both feet on the floor, says a short word in Hungarian, and is a baker again.
+31 RO.BS Roz stops at every stop, because the timetable says so and because you never know, and so far tonight you did know, every time.
+32 GI.RS Between records, Gideon looks through a box marked ARCHIVE / DAMP. He's been meaning to since he started. It's mostly damp.
+33 WA.FH The jigsaw on Walter's table is a harbour, a thousand pieces, all sky. He's been working on the same cloud since Wednesday.
+34 MA.T3 Mabel looks out at the dark where the allotments are. Her plot's up there somewhere, undug, thinking less of her.
+35 SU.LA Sunny pins a new card to the laundrette noticeboard, low down on the left, under the piano lessons. He checks the street first.
+36 T.LA The new card says: The dryer door is a porthole. / I have seen whole weather systems / of other people's towels. It isn't signed.
+37 TO.T4 The last stitch goes through. Tove ties off, bites the thread, and flexes the little spine to see if it will talk back.
+38 JU.FH June has a document open on the station computer called LEO REF. It's been open for two weeks. It says: "I have known Leo".
+39 BE.T1 Bea shines her torch on the clocks in her room. There are three. She realises that nobody has told them about tonight.
+40 IM.BK Imre comes downstairs to the bakery, ties his apron, and lights the oven. Two o'clock start. He's twenty minutes early, and proud of it.
+41 CO.VI Constance finds, behind the biscuits, a library book she's been not-finding for twenty-three years.
+42 CO.VI The book is Why I Am Not a Christian. She was seventeen. It had seemed important at the time that somebody see her reading it.
+43 OD.QC Odile puts her coat on over her nightdress. She isn't going anywhere. She just thinks better in a coat.
+44 LE.QY Leo hears something in the boatyard that could be a hinge. Hinges don't usually repeat themselves with more feeling.
+45 T.SQ The moon has come round to the statue's good side. The statue hasn't really got a good side, but the moon is generous.
+46 RO.BS Roz has the radio on in the cab. She's never missed a show. It's never crossed her mind that he might like to be told.
+47 GI.RS Gideon pulls a reel from the bottom of the damp box. On the tin, in pencil: TIDES, L. VANE. He knows one Vane. He rents from him.
+48 PE.CH Percy's little radio, on the ledge beside the clock, crackles twice and dies. He taps it. He has a shop full of batteries, a hundred and four steps down.
+49 HA.T2 Ines is asleep. Hana doesn't move. Fitz doesn't move. A floorboard thinks about it.
+50 FI.T2 "Go for a drive," Hana mouths. "Or a walk. One of us should see outside." Fitz tiptoes to the van like a burglar returning something.
+51 NK.BY Nkechi picks up the white enamel and shakes it by her ear. A nuisance, but maybe a useful one.
+52 SU.LA Sunny folds the last of the Doyles' things while they're still warm. They left the load at teatime and, he thinks, forgot they own it.
+53 MA.T3 Mabel sits down at the kitchen table with a pad of blue paper. She hasn't bought blue paper since 1988, so she knows there's some left.
+54 WA.FH Walter hears no footsteps for a while, and wonders if June has finally sat down. He hopes so. He listens to it hopefully.
+55 JU.FH "I have known Leo," June types, "for three years." She stops. It's a start, in the sense that it was a start two weeks ago.
+56 TO.T4 Tove looks at the clock, then at the finished book, then at her coat. It's a bit late to be delivering things.
+57 BE.T1 Eleven clocks, Bea counts, if you include the oven. Mum will be home at two, or possibly one, or possibly two.
+58 PE.CH Percy puts his hand flat on the pendulum's case, the way you would on a horse. "Nearly," he says.
+59 ME.CH Here's the last minute before two. If you go on to the next one, mind the step.

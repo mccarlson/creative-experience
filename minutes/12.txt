@@ -1,0 +1,60 @@
+00 T.CH Noon. The clock gives it everything. A pigeon who's lived there for years is shocked, as she is daily.
+01 RO.BS Roz pulls out of the depot with the owl on the dashboard and seven hours' sleep in her. The bus feels like it's had a service.
+02 HA.T2 "Did you get anything?" says Fitz. "A roll," says Hana. "Where is it?" says Fitz. Hana looks out of the window.
+03 OD.FE Odile rings the bell for the last boat before lunch. She takes the long way round to the wheelhouse, by the bow.
+04 NK.BY Nkechi's got a brush in her teeth and another in her hair, and she's looking everywhere for a brush.
+05 LE.SQ Leo goes past the statue with his boots round his neck. He gives it a satsuma. Everybody else seems to have.
+06 TO.LB Tove's eating a cheese sandwich under a sign that says no food. She put up the sign.
+07 MA.T3 Mabel cooks one chop. She lays out her evidence around it: a notched stick, a list of names, a clod.
+08 SU.LB Lap four. Sunny's going to do it this time. There's a pram in the doorway. He'll do it next time.
+09 T.QC In the kitchen drawer, or rather under the biscuit tin, there's a letter. It says "at your earliest convenience". It's still not that.
+10 PE.QY Percy eats a bag of chips he hasn't got, with vinegar, in his head, beside her. "Right," she'd said. "Chips."
+11 RO.BS Four on at the square, two off at the library, one on at the war memorial with a cello. Roz waits till the cello's sitting down.
+12 T.CH Twelve past twelve. A moment ago the two hands were lying one on top of the other, and then the big one had to get on.
+13 WA.FH Walter has his good shirt on. "Is it an occasion?" says the girl. "It's an errand," says Walter.
+14 T.VI On the vicarage draining board there are nine teacups. She lives alone. People come and tell her things, and then they go off lighter, and there are the cups.
+15 IM.BK Imre's asleep in the chair in the bakery window, in full view of the street, with his hands turned up in his lap. People walk past more quietly.
+16 BE.BY Bea makes a plaster cast of a trainer print by the boat shed. It's not plaster, it's porridge, but the principle holds.
+17 T.BY The gull's come down from the skylight to look at the porridge.
+18 FI.T2 "Your turn," says Hana. "Is it?" says Fitz. Neither one's been keeping count, and it's always been both.
+19 IN.T2 Ines is passed from one shoulder to the other. The view's better on the left. She'll be having the left from now on.
+20 GI.RS Gideon's awake. He doesn't move. He's checking, with his eyes shut, that he can still hear paper when he turns his head.
+21 GI.RS It's real. "OK, FLUTE GREW ON ME," says the wall.
+22 T.RV Nearly there. The water's got up to the second-highest ring in the quay, the one the kids all dare one another to touch.
+23 OD.FE Odile gets out her lunch: bread, cheese, an onion. She eats with one eye on the river. They've been married, more or less, for forty years.
+24 T.RV The boats stop swinging. A leaf in the middle of the channel is just sitting there, going nowhere, like a hand on a clock.
+25 T.RV High water. Quillet and the river look each other in the eye.
+26 T.RV And down it goes again. That's all it does all day, and I notice nobody's ever called it lazy.
+27 RO.BS There's a clicking noise from the bus's ticket machine. It's nearly out of paper. "Funny," says Roz to the inspector. "I'd have said there was forty foot left in that."
+28 LE.PI Leo hangs his jacket on the goalpost. It's been washed, and it's still a bit cat.
+29 IM.BK The chin goes down. The hands stay as they were. Imre's grandmother, wherever she's been put, has the other chair.
+30 T.PI The visitors have come over on the ferry with nine men and a dog. The dog's put down as a substitute.
+31 GI.RS Gideon goes down to the shop to say something to Percy, and there's a sign on the door that he's never seen before. He reads it. He puts his palm flat against the glass.
+32 CO.HL Constance has made tea for the hall's Sunday lunch club, and is on her third go of cutting a cake into twenty-one.
+33 JU.LB June's asleep. Beneath her the library goes on under its breath.
+34 T.TR Everybody's sitting down at once. You can hear it go along the Row: chairs, then forks, then nothing, then "Is there any more gravy?"
+35 NK.BY Nkechi's cake has gone down by a third. It seems to happen when she isn't looking. She's the only one here.
+36 MA.T3 "Not Dennis," says Mabel to the chop. "Not him on four. It's someone with a bad back by now, or I'm a Dutchman." She's Dutch on her mother's side.
+37 OD.FE Odile shares the crust with a gull, on the understanding that there'll be no more discussion of the onion.
+38 SU.LB Lap six. "Are you coming in," says a voice through the letterbox marked RETURNS, "or are you a planet?"
+39 TO.LB Tove goes back behind the desk, sits down fast, and opens a book. It's upside down. She turns it.
+40 SU.LB Sunny wipes his feet for quite a while.
+41 T.LB There's a man at the desk with something small and grey in his hand, and there's a woman behind the desk reading page one with enormous attention.
+42 SU.LB "I found this," says Sunny, "in lost property. I think it's one of yours." He puts it down on the desk between them, square to the edge.
+43 TO.LB Tove looks at the book. She looks at the spine. "821," she says. "No, that's right. That's where that goes."
+44 SU.LB "It's just that I didn't..." says Sunny. "No," says Tove. "They don't, very often. It's a problem with the whole section."
+45 TO.LB Tove opens it at the back, takes up her stamp, breathes on it, and brings it down. "Three weeks," she says. "You can renew it. There's no limit on that one."
+46 SU.LB He'd thought of a lot to say, on the way round. "Thank you" is what's left of it.
+47 TO.LB "There were some spare pages," says Tove, to the stamp pad. "At the end. I thought you'd probably want those."
+48 T.LB He turns to the end. There are spare pages. There are a great many of them.
+49 GI.RS Gideon eats cereal out of a saucepan, and walks slowly round the room, reading.
+50 HA.T2 There's a knock at number two. It's the girl from next door, with a cat in her arms, come for her lunch. "This is Admiral," she tells Ines. "He's been through a lot."
+51 IN.T2 Ines and Admiral look at each other. Each sees something small, furious and well looked after.
+52 BE.T2 "Can I ask you a question?" says Bea to Fitz. "Where were you at one in the morning?" Fitz drops the toast.
+53 FI.T2 "Which one?" says Fitz.
+54 BE.T2 Bea puts down her pencil. Which ONE. She hadn't thought of that. There were two of them. There was a whole other hour.
+55 T.PI The groundsman explains to the captains about the shape of the pitch. There's one corner they're asked not to dwell on.
+56 LE.PI Leo jumps up and touches the crossbar. The three crows that sleep there look at him from a tree, like landlords.
+57 SU.SQ Sunny walks back across the square, with a book under his arm that he's borrowed. He's got a date in it and everything.
+58 BE.T2 WHO WAS UP, Bea writes, at the top of a clean page, BETWEEN ONE AND ONE?
+59 T.PI The referee looks at his watch, holds it to his ear, and shakes it. He's not had it right since breakfast.

@@ -1,0 +1,60 @@
+00 T.CH Ten o'clock. The organ comes in a beat after the choir, or the choir a beat before. It's never been settled.
+01 CO.CH "Good morning," says Constance. There are twenty-one of them. She notes the extra two and is careful not to look at them too gratefully.
+02 PE.HW "Excuse me," says Lorna Vane. Percy presses rewind.
+03 RO.T1 Pancakes. Roz flips one, and it comes down more or less where she'd asked it to.
+04 T.CH The sun comes through St. Somebody in the south window. He's lost his label. He's holding either a loaf or a boot.
+05 PE.HW "Excuse me," says Lorna. "That's all right, love," says Percy.
+06 MA.CH Mabel's in the third pew looking at people's shoes.
+07 SU.LA Sunny's hidden the book beneath the till. He's got it out again. He's put it in his apron pocket and he's just going to leave his hand there.
+08 BE.T1 "Somebody brought him back," says Bea with her mouth full. "Somebody with a green ladder or a green roof." "Eat," says Roz.
+09 OD.FE On Sundays between ten and eleven no one crosses. Odile sits on the bow with her legs hanging over, just above the A.
+10 MA.CH The size ten in the pew in front belongs to a man of ninety. Mabel rules him out, but it's close.
+11 HA.T2 Hana's lying on the floor next to Ines, to see what she sees. It's mostly ceiling. She can sort of see what all the fuss is about.
+12 T.FE The river goes past beneath a woman's boots. Neither of them's in any hurry. It's got about two hours to run, and so has she till lunch.
+13 WA.FH Draft five has a joke in it. Walter takes out the joke. He puts it back in.
+14 T.CH The two sisters who don't speak sing in perfect thirds.
+15 FI.T2 Fitz is home and lying flat on the kitchen floor for his back. Ines has been put down next to him. Hana's still down there. It's turned into the place to be.
+16 T.SQ The statue has three satsumas now.
+17 NK.BY Nkechi stands in front of a blank board. It isn't for anyone. It isn't going over a door. She's been walking round it for a fortnight like it was a dog.
+18 LE.CF Leo's third alarm goes off. He's looking right at it. He'll get up at the fourth, as agreed.
+19 CO.CH During the second hymn, Constance goes over her notes. There's the wobble to allow for. She always starts leaning at "however".
+20 PE.HW The tape goes on past the tides. There's a chair, and papers, and then Lorna, thinking she's off the air, says, "Right. Chips." And then it stops.
+21 PE.HW Percy laughs. It hasn't been used for a while, and comes out with some dust on it.
+22 T.TR There's a smell of roast on Tanner's Row, though it's only twenty past ten. Somebody's keen.
+23 IM.BK Imre's washing trays. He's humming, and it's the horse again. Verse nine. The horse is having second thoughts.
+24 T.LB There's a librarian on her way down the hill who's told herself she's not going to go by way of the laundrette.
+25 TO.LA Tove goes by way of the laundrette. She looks straight ahead. From the corner of her eye she sees a man in an apron, with one hand in his pocket, not moving.
+26 SU.LA Sunny sees the librarian go past, looking straight ahead, harder than anyone needs to. Oh, he thinks.
+27 T.PI The visiting team have rung to say there are nine of them, and could they borrow two.
+28 CO.CH Constance climbs the two steps to the lectern, and squares her pages, and looks out at them all.
+29 CO.CH "Patience," she says, "is a word we mostly use on other people."
+30 CO.CH She gets to "however". She leans, as she's leaned every Sunday since Easter, ready to go with it.
+31 CO.CH! It doesn't wobble. Constance is braced for a lurch, and there isn't one, and she's left leaning on something that simply holds. She completely loses her place.
+32 T.CH The pause goes on for eleven seconds. Afterwards people will say it was the best part.
+33 CO.CH "Most of what holds us up," says Constance slowly, off the page now, with both hands on the wood, "we never see."
+34 MA.CH Mabel thinks of a bed, dug end to end. She looks along the pew at eleven pairs of shoes. "Hm," she says, during a sermon.
+35 T.VI The lamp's still on in the vicarage. It's broad day. Nobody's going to notice now until dusk, when they'll think how early she's lit it.
+36 PE.HW Percy takes the egg sandwich out of his pocket and eats it. Then he reaches over and makes a small sign for the door.
+37 T.HW The sign on the hardware shop says: BACK AT SOME POINT. In fifty-one years it's never said that.
+38 OD.FE Odile's thinking about the kitchen drawer. "Keen to discuss your plans." She hasn't got any plans. She's got a boat, with its name on.
+39 RO.T1 Roz tries on the idea of telling Bea that she works too much. "I like the bus," Bea says, before she's got to it. "It's just when it's late."
+40 T.RV Up the river come the leaves, in ones and twos, like people arriving early for something.
+41 CO.CH Constance looks under the lectern in the last hymn, pretending to look for her glasses. There's a slip of oak there, planed to fit, pale as butter. That's not wood swelling. That's somebody.
+42 CO.CH She sings the last verse much louder than she'd planned.
+43 T.BY The loft window's open. There's a woman in it, holding a brush up at arm's length, one eye shut, measuring the river.
+44 NK.BY She puts one line down. It's blue. It doesn't bite.
+45 T.SQ A dog's discovered the satsumas.
+46 HA.T2 "I'm going out," says Hana. "To the bakery." "It'll be sold out," says Fitz from the floor. "I know," says Hana, putting on lipstick.
+47 T.CH Coffee's served at the back of the church, from an urn that's older than the vicar and has more opinions.
+48 MA.CH "What size are your feet?" Mabel asks Dennis, over the biscuits.
+49 T.CF Upstairs from the chip shop, the fourth alarm draws breath.
+50 LE.CF Leo gets up. There's a stripe of sun over the floor with a pair of dirty football boots in it, like an exhibit.
+51 TO.LB Tove unlocks the library, turns on the lights, and says good morning to the whole building, under her breath, by floors.
+52 CO.CH "Lovely sermon," they're all saying to Constance at the door. "I liked the gap."
+53 LE.CF Leo has a bowl of cereal standing up. His shoulders hurt. He looks over one of them in the mirror. Four lines, like a stave.
+54 TO.LB There's a book on the floor under the returns slot. It's fallen open. Tove picks it up as you'd pick up something from a nest.
+55 TO.LB! Why I Am Not a Christian. 211. Due back twenty-three years ago in March. Tove looks along the shelf at a gap she's dusted every week of her working life. There's a cheque in chapter two.
+56 TO.LB She holds the cheque up to the window. It's been signed, naturally, and very legibly, by the vicar.
+57 TO.LB Tove Lindqvist laughs out loud in a library. She looks round, scandalised, to see who it was.
+58 TO.LB She slides the book into the gap. It goes in with a sound like a held breath.
+59 LE.CF Leo opens his laptop to check on the paramedic course, which he does every day, and every day there's nothing.

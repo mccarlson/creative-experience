@@ -1,0 +1,60 @@
+00 T.CH Six o'clock, and dark, and white. The bell sounds as though it's been wrapped in something for the post.
+01 OD.QY Odile walks the quay by memory: forty steps to the bollard, turn, and then the slope begins under your left foot.
+02 IM.BK Imre washes the flour off his arms, and there he is under it, a man of fifty-two, more or less as he'd left him.
+03 JU.FH One hour to go. June never thinks that. She thinks: nine curtains, six pills, two baths, a bus.
+04 MA.T3 Mabel gets out of bed in instalments.
+05 T.RV A fish jumps in the fog. There's the sound of it going in, but I couldn't swear to it having come out.
+06 OD.QY There are shapes in the fog this morning that Odile has known for forty years: bollard, bench, bin. She says good morning to two of them.
+07 FI.T2 Fitz tries to pick up his daughter and finds that his back has been replaced with somebody else's. "Slept funny," he says.
+08 MA.T3 Mabel reads her paper with the crossword facing away from her, so that it doesn't think she's keen.
+09 HA.T2 Hana's found dirt on the stairs, in the shape of Fitz's boots. A nice drive, he said. She sweeps it up. Marriage, she thinks, is partly the withholding of evidence.
+10 T.BY At the boatyard you can't see the boats, only where the fog is boat-shaped.
+11 WA.FH Walter asks if there's been any post. "It's Sunday, Walter," says June. "Is it?" says Walter. "You never know."
+12 T.RV Dead low water. The river's done all the leaving it can. It stops, and has a look at what it's got left, which is enough.
+13 OD.FE Odile feels for the ferry's rail with her hand, and there it is, wet and cold, like a dog's nose.
+14 OD.FE There are eleven things to check on the ferry before the first crossing. Odile checks twelve. The twelfth is whether she still wants to.
+15 T.TR A light goes on at number three, a light goes on at number five. Number four stays dark: librarians.
+16 JU.FH "Is that boat in?" says Mr. Osei. "Tied up and safe," says June. He nods, and gives her the rest of his toast, for the lads.
+17 T.SQ A delivery van with nothing for anyone goes twice round the square, looking for the way out.
+18 OD.FE Odile greases the winch. She thinks of it as breakfast in bed.
+19 CO.VI Constance wakes up and thinks she's late, thinks she's early, and then lies there working out which kind of year it is.
+20 MA.T3 Mabel does her back exercises, which are a list of complaints delivered while holding on to the sink.
+21 T.CH The fog on the hill is a shade less black. Nobody'd call it light. It's just stopped insisting.
+22 PE.HW Percy boils two eggs and eats one. He's stopped pretending that's by accident. The other's for his sandwich.
+23 HR.RV The heron stabs once at the shallows, and comes up with something silver, and swallows it, and goes back to looking like it hasn't.
+24 T.LA A blue light in the laundrette says a cycle's finished. There was nobody's washing in it. Machine seven likes to get ahead.
+25 OD.FE Odile polishes the brass bell with the end of her scarf. PATIENCE, it says round the rim. She always thinks at least the bell's still got it all.
+26 T.QY Along the wet sand below the wall go a gull's prints, then a gull, then the fog.
+27 JU.FH June's relief has rung to say she can't find her car. She's not lost it. It's outside her house. She just can't see it.
+28 WA.FH Walter puts his cap on to see how it looks. It looks like Thursday, he thinks. It always made every day look like Thursday.
+29 T.AL Down in the lane beside the allotments there are tyre marks in the frost, and beside them the prints of a pair of very sensible boots.
+30 OD.FE The fog's going grey and then pearl and then the colour of the inside of a shell. Odile takes her tea up to the bow to wait for the other side.
+31 T.BK There's a queue at the bakery already. It's one person, but he's standing like a queue.
+32 IM.BK "We open at seven," says Imre through the glass. "I know," says Mr. Aldous. "I'm only smelling."
+33 BE.T1 Bea's still asleep, with her mouth open and a weight on her feet that she's decided, somewhere down in the dream, is a suitcase.
+34 T.RV Water comes in over the lowest stone of the slip, about as wide as a hand. The tide's back. It doesn't make a thing of it.
+35 OD.FE There's a smell of paint, Odile notices. She looks about for the reason. She leans out over the bow with her tea in her hand.
+36 OD.FE! PATIENCE. All of it. White as a tooth and an inch high in the serifs. Odile reads it upside down, and then goes ashore and walks into the river up to her boot-tops to read it the right way up.
+37 OD.FE She stands in the water and says it aloud. It's fifteen years since she could.
+38 OD.FE It'll have been the council, she thinks. They do it up before they sell it. Then she looks at the I. There's a small extra foot on it. No council ever did that.
+39 T.FL Something orange is going on behind the fog in the east.
+40 OD.FE Odile's tea's gone cold. She drinks it anyway, with her free hand flat on the P.
+41 MA.T3 Mabel boils an egg and stands over it. She's never trusted a timer with anything she was going to eat.
+42 T.SQ The statue comes out of the fog a bit at a time: hat, nose, outstretched hand. He seems to be checking for rain.
+43 HA.T2 Hana puts a pair of socks on Ines, the ninth and tenth. She's wearing both. She's wearing them out of order. No one minds.
+44 IN.T2 Ines has got hold of a sock with a foot in it. They're both hers! It just keeps getting better.
+45 CO.VI Constance irons a surplice while going over her opening line. She's burnt two that way and, frankly, they were better sermons.
+46 T.CH A blackbird starts up somewhere near the vestry, stops to clear his throat, and starts again from the top.
+47 TO.T4 Tove dreams that someone has reshelved the entire river, alphabetically, and that it works rather well.
+48 T.RV Sunrise. In the fog it isn't anywhere in particular. Everything just turns out to have been a colour all along.
+49 JU.FH June sits down to do the handover and opens last night's log.
+50 JU.FH! "1.15 ALL WELL." It isn't her writing. "1.30 MRS PETRIE: POST. 1.50 ALL ASLEEP INCL. NURSE." It's all in capitals, dead level, like an address. June reads it with her hand over her mouth.
+51 JU.FH She looks up. Down the corridor there's a very old man in a very old cap, looking hard at a jigsaw.
+52 JU.FH June thinks about the rules she'd have to break to leave the page in. She initials it, and writes next to the initials: "Thank you, night staff."
+53 T.QY The fog's gone thin enough on the quay to see the bench, and a gull sitting on it, one end, as if someone might want the other.
+54 WA.FH "Sleep all right, Walter?" says June. "Like a log," says Walter. She nearly loses her composure altogether.
+55 OD.FE Odile unhooks the chain and rehooks it. Five minutes. She keeps finding reasons to walk past the bow.
+56 IM.BK Imre puts the poppy seed rolls in the front of the window, where he's never dared to.
+57 T.FL There are three people on the far bank waiting for the ferry, each looking at the fog as if it's running late.
+58 IM.BK Imre turns the key in the shop door. Mr. Aldous takes his hat off.
+59 OD.FE "Right, Patience," says Odile. For the first time in years she's not the only one who can see who she's talking to.

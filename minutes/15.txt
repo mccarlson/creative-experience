@@ -1,0 +1,60 @@
+00 T.CH Three o'clock, with an extra note at the end from a gutter.
+01 MA.FH Mabel goes to tea at Fennel House on Sundays. She's signed in the book, and wiped her boots. She's got a face on that she has never worn before, and hopes it's indifference.
+02 T.FH "Mr. Pym's in his good shirt," says the girl. "Is he," says Mabel. "I hadn't heard."
+03 WA.FH "Mrs. Achterberg," says Walter. "Mr. Pym," says Mabel. She sits down, in the chair across from the jigsaw, and looks at the sky, all thousand pieces of it.
+04 WA.FH "I had a letter this morning," says Walter. "Did you?" says Mabel. "On a Sunday?" "Hand delivered." "Fancy," says Mabel. She's gone pink in one ear.
+05 MA.FH "Who from?" "It wasn't signed," says Walter. "I expect they'd got their reasons," says Mabel. "I expect they had," says Walter. "Lovely sevens."
+06 MA.FH Mabel picks up a piece of jigsaw and puts it in, first go. It was the edge of the harbour wall. He's been trying it as cloud for three days.
+07 T.FH Neither of them says a word for four minutes. The staff keep looking in on it. It's better than the television.
+08 IM.BK Under the shop, in the cool, a dish of dough is resting for tomorrow. It's in no hurry. It's been told that it needn't be.
+09 OD.FE There's one waiting for the ten past three. It's the sign painter, with her hands pushed right down in her pockets. "Single?" says Odile. "Return," says Nkechi.
+10 OD.FE Odile holds out her hand for the fare. Nkechi's got to take hers out of her pocket. There's white down the side of three fingers, and round the nails.
+11 OD.FE Odile looks at the hand. She looks at the river. She closes the hand back up round its coins, gently, like shutting a purse. "Not on this boat," she says.
+12 NK.FE They cross. It takes four minutes, and neither of them mentions it. Halfway over, Odile rings the bell, for no reason at all.
+13 NK.FE "The I's a bit wide in the foot," says Nkechi at last, to the water. "It's the best one," says Odile. "It looks like it's staying."
+14 T.FL Nkechi steps off on the far bank, and walks away very fast, and at the bend in the lane does one small skip, and looks round to see if the cow saw.
+15 T.FL The cow saw.
+16 OD.FE Odile's got the ferry to herself. She gives the P a wipe with her sleeve. Hello, she thinks, and it's a second or two before she sees that she means herself.
+17 RO.BS Five of Quillet's finest get on the bus, dripping, with a ball. "How'd it go?" says Roz. "Four," they say, and leave it at that.
+18 HA.T2 "It wasn't you, was it," says Hana. "The washing." Fitz has got his feet in a bowl. "What washing?" says Fitz. She studies him. He's so good at this, she thinks.
+19 FI.T2 What washing? thinks Fitz.
+20 SU.LA "And how is it tied?" Sunny asks himself. He's got a needle out. He's got a cereal box, and nine sheets of paper. It can't be that hard. It's very hard.
+21 CO.LB "I'd been so sure," says Constance, with her shoes off, by the radiator. "At seventeen. I miss it. It was like having a motorbike."
+22 TO.LB Tove's never had anyone in the library after closing. It's got a different sound to it, like a theatre with the audience still in.
+23 GI.RS Gideon's recorded eleven minutes of a drip. He plays it back. It's got better the longer it's gone on. So do most things, he's starting to think.
+24 PE.HW It's gone quiet in the shop. Percy presses play. "Good evening," says Lorna. "Evening, love," says Percy, and gets on with sorting the washers.
+25 T.TR It all goes back out on the lines: sheets, shirts, one bra fewer.
+26 JU.LB June opens her eyes. It's twenty-six minutes past three on a wet gold afternoon, and someone downstairs is laughing in the 200s.
+27 JU.LB June lies there and thinks about capital letters. ALL ASLEEP INCL. NURSE. It starts as a smile, and gets away from her.
+28 BE.QY Bea's on the quay with her case notes. A cat's life has a lot of people in it, when you start asking. It's more like a town.
+29 LE.CF Leo's in the shower for the second time today. The water runs brown, then grey, then clear, then he just stays there.
+30 MA.FH "Your gate wanted oiling," says Walter, out of nowhere. "I know," says Mabel. "I left it. So's I'd hear you come."
+31 WA.FH Walter Pym, who's been bitten by eleven dogs and never flinched, has to look out of the window for a bit.
+32 T.FH The tea's gone cold. The girl who came to take it away has turned round, and gone out again, and shut the door behind her with both hands.
+33 MA.TR Mabel's walked home before anybody can ask her how her tea was.
+34 T.SQ The puddles in the square are full of sky. The statue's got a bit in each palm.
+35 NK.FL Over on the far bank, Nkechi's sat down on a wall to look at Quillet from the outside. It goes: river, quay, roofs, tower. She'd been making it too tidy.
+36 NK.FL She counts the windows. She'd wondered which ones to light. All of them, she thinks. There's always someone.
+37 HR.FL Ten feet along from her, the heron's looking at the same thing. They don't discuss it.
+38 IM.BK Imre's asleep upstairs, flat out, properly, with both hands under the blanket.
+39 T.CF The chip shop's delivery has come: nine sacks of potatoes. They've still got the field on them.
+40 RO.BS An old man gets off by the front step. "Thank you, driver," he says. "Thank YOU," says Roz. It goes back and forth for a bit. The bus is now two minutes late.
+41 LE.TR Leo walks up to Fennel House, with wet hair, eating a banana. He's rehearsed what he's going to say to June, and then he remembers that June's on nights.
+42 HA.T2 Hana's writing an email to her old boss. It starts: "I read a word last night".
+43 T.LB Upstairs, a kettle's going on. Downstairs, a kettle's going on. The library's hardly ever been so busy.
+44 WA.FH Walter's by the door with his coat on, and his cap. He's been there since half past.
+45 LE.FH "All right, Mr. Pym?" says Leo. "Where to?" Walter pats his top pocket. "Delivery," he says.
+46 LE.FH "Wheelchair?" says Leo. Walter gives him a look. Leo puts the wheelchair back, then brings it along behind, the way you'd bring an umbrella.
+47 WA.FH It's twenty-two paces to the gate. Walter does it in twenty-two. "Now the hill," he says.
+48 T.TR There's a postman on Tanner's Row. A curtain moves at number nine, and then a curtain moves at number ten. He was before their time. But they'd know that cap.
+49 WA.TR "Number one's a stiff flap," Walter tells Leo. "Number four, mind your fingers. Number seven had a goose." He's a bit out of breath. "I could do this in the dark. I did do it in the dark."
+50 T.QY The cloud's gone off to rain on somebody else. The light on the river's so low that every ripple's got its own shadow.
+51 LE.TR "Can I ask you something?" says Leo. "Did you ever get scared?" "Every morning, at number eleven," says Walter. "You go up the path anyway. It's the path that does it."
+52 PE.HW Percy's looking at his shelves. He takes down one tin of three-in-one, and then a small brass bell. He doesn't know who they're for. They'll know.
+53 OD.FE Four to four, and there's a yellow in the light. Odile always thinks of it as the river's lamp being lit.
+54 T.T1 On the oven at number one it says 15:54, and it's not lying.
+55 WA.TR They stop to breathe outside number six. Leo doesn't say anything about the wheelchair. Walter doesn't say anything about Leo not saying it.
+56 MA.T3 Mabel's got her feet on a stool, and her eyes shut. She hears footsteps on the Row. She'd know them anywhere, though they've got slower, and there are four more of them.
+57 MA.T3 She doesn't get up. She listens for the gate.
+58 T.T3 The gate squeaks. It's not been oiled since 1961.
+59 WA.T3 Walter Pym goes up the path.

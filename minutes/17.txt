@@ -1,0 +1,60 @@
+00 T.CH Five o'clock. The chip shop sign lights up: FISH & HIPS. The town can relax.
+01 OD.FE Second-last crossing. Two aboard, and a bicycle. The river's gone the blue you only get for about ten minutes, and not every day.
+02 SU.LA Sunny turns on the lights in the laundrette, and the whole street's got somewhere to look.
+03 MA.T3 Mabel's washing up two cups. She does one, and then she thinks she'll leave the other one for a bit.
+04 LE.CF There's a queue at the chip shop: a goalkeeper on one side of the counter, and most of his defence on the other.
+05 HA.T2 There's nothing in the world as clean as Ines Doyle at five past five. It won't last. That isn't the point of it.
+06 RO.BS Roz puts the inside lights on. From the pavement a bus at dusk is a sort of aquarium. She's always liked to think that they look in and envy the fish.
+07 GI.RS Gideon's changed the ribbon in the studio typewriter. He's cutting up paper, very narrow, the width of a bus ticket.
+08 T.CF In the yard, the potatoes are waiting to hear their names.
+09 WA.FH Walter hangs up his cap. He looks at it on the hook. It looks like somebody who's just got in.
+10 T.RV The river's lost its colours, and it's keeping the light in a thin strip down the middle, like a dropped ribbon.
+11 PE.HW Percy pulls down the blind. He takes the cassette player upstairs under his arm. He's not leaving it in the shop. He's not having someone buy it.
+12 NK.BY Nkechi paints a window, and lights it, and thinks: who's that, then? It turns out she knows. She goes on to the next.
+13 T.SQ The square's lamps come on, and the statue gets back his shadow, and then, as the last lamp catches, another three.
+14 CO.VI Constance is putting together something short for evensong. There'll only be the three of them, and the dog. She thinks she might just say thank you, and sit down.
+15 JU.LB June's packed two sandwiches. The one's for her. She's going to eat it sitting. She's thinking of making it a policy.
+16 T.CH The moon's due. Behind the hill on the other side there's a paleness, like someone coming up the cellar stairs with a lamp.
+17 BE.CF Bea's got to the front of the queue. She can just get her chin on the counter. "I'd like to ask you some questions," she says, "and a small chips."
+18 T.FL It's up. It's huge, and it's orange, and it's got a tree on it. The full moon stands on the far bank as though it's waiting for the ferry.
+19 BE.CF Bea lays it all out on the counter: a chip, a splinter, a flake of green. "Do you know anything," she says, "about my cat?"
+20 LE.CF "What cat?" says Leo. He's got four scratches coming up out of the back of his collar.
+21 BE.CF Bea looks at the scratches. She looks at him. She's got a whole page of questions left. She shuts the notebook.
+22 BE.CF "He was very thin," she says. "He'd been up there since Thursday. He wouldn't have come down for just anyone." She pushes over her money, and Leo pushes it back.
+23 LE.CF "If I'd seen a cat," says Leo, shaking the vinegar with enormous care, "I'd have said he was a really brave one."
+24 BE.CF "He is," says Bea. Her voice has gone funny. "He'd say the same." She takes the chips out, and there's a bit of haddock on the top, in its own paper, marked with an A.
+25 OD.FE Odile looks at the moon. "I suppose you'll be wanting to come across," she says.
+26 T.QY The first star's out over the quay. It's a planet. Nobody tell it.
+27 HA.T2 Hana's got a reply from her old boss. It's only one line. "Which word?"
+28 FI.T2 Fitz comes across the hot-water bottle, and the pumpkin, and the boots by the door, brushed. He thinks: I must be in trouble. He starts on the potatoes.
+29 IM.BK Imre's awake, and it's dark, and he's no idea if it's morning. He lies there and listens. Chips. It's evening.
+30 OD.FE The last crossing. No one's waiting on the quay, and no one's waiting on the other side. Odile takes her over anyway. The moon's paid.
+31 OD.FE She stops the engine halfway, just for a minute. It's very quiet. The cable lifts and drips. There's the town, all lit, and it's in the water too, the other way up.
+32 OD.FE "All right," says Odile. She isn't talking to the river. She pats the rail. "All right, Patience. Not yet."
+33 T.FE The engine starts. The moon follows her back as far as the slip, and stops there, out of manners.
+34 GI.RS Gideon types: "TO THE DRIVER OF THE NIGHT BUS. 1. YES, THAT WAS TOO MUCH FLUTE. 2. HOW DID YOU KNOW I NEEDED THAT." It takes up nine inches.
+35 T.TR It's dinner time, or tea time, or supper. There are three schools of thought on Tanner's Row, and they've all got the oven on.
+36 BE.T1 Admiral's got his haddock in his own dish. Bea watches every mouthful. "He says you were brave," she says. The cat gives it some thought, and doesn't correct her.
+37 T.LA A man in the laundrette's watching his only good trousers go round. He's got a date at seven. He's sitting there in swimming trunks, and nobody's said a word.
+38 SU.LA Sunny gives him the quick dryer, and doesn't charge him, and writes down "swimming trunks, October" on one of the spare pages.
+39 OD.QY Odile ties up. She does two half hitches, and one more for luck, and hangs up the chain. She's got a letter to write.
+40 T.BY In the boatyard loft, there's a light on, and on the board in there, there are eleven more.
+41 IM.BK Someone's knocking at the back door of the bakery. Not the fox. She doesn't knock.
+42 NK.BK It's the sign painter. She's got yellow on her chin, and an empty cake box in her hands, washed. "I'm forty-five," she says. "Plus one hour," says Imre.
+43 IM.BK "You remembered," says Nkechi. "You asked me not to mention it," says Imre. "So I didn't mention it." He's never been so embarrassed. He offers her a chair, the one in the window.
+44 T.BK From across the street, there are two people sitting in a lit bakery, with the shelves all empty behind them. They're splitting an apple. One of them's talking with the knife.
+45 NK.BK "Your sign's going," says Nkechi. "The B wants doing." "I can't pay," says Imre. "What do you charge?" She thinks about it. "Walnut," she says.
+46 T.RV The tide's going out in the dark with the moon all over its back.
+47 PE.HW Percy finds a clean shirt and a tie with small anchors. "Don't look at me like that," he says to the photograph. "I'm only going to have a look at the clock."
+48 T.CF Haddock's off. There's a noise from the queue like a ship going down.
+49 HA.T2 "Hour," Hana writes back. "It was hour." She presses send, and there's a kind of click in her, like a drawer going home.
+50 JU.SQ June walks up to work through the square. She's early. She stops at the statue, and puts something in his hand. She's heard it's the thing to do.
+51 T.SQ It's half a sandwich, wrapped. He's probably never been offered one before. WHO DID SO MUCH FOR.
+52 FX.AL The fox gets up, and stretches front, and stretches back, and sticks out her nose. Bonfire, chips, moon, old woman. It's all still here.
+53 RO.BS Roz is driving round the last bend before the river, with nobody on, when the moon comes in at the windscreen, and gets off at the back.
+54 TO.T4 Tove's got her feet up, and a fire, and a book about somebody who did a great deal more than she has. She doesn't mind. She turns down the corner of a page. She turns it back. Good heavens.
+55 T.VI The vicarage lamp's got the dark it's been waiting for.
+56 IN.T2 Something's gone wrong. It's all gone wrong. It's never been this wrong. Then there's milk.
+57 T.SQ Three minutes to six, says the tower. The man with the clean trousers looks at his watch, which says three minutes to seven, and starts to run. He's going to be so early.
+58 WA.FH Walter's put the blue letter in the drawer beside the bed. He's shut the drawer. He's opened it again, to see it there.
+59 OD.QC Odile takes the lid off the biscuit tin, takes a biscuit, moves the tin, and picks up the letter.

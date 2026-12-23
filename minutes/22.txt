@@ -1,0 +1,60 @@
+00 T.CH Ten o'clock. The tower says it to whoever's left.
+01 OD.QC Odile gets into bed, puts out the lamp, and listens for the cable. Tick, it goes, against the post. It's no nearer keeping time. She'd miss it.
+02 LE.CF Leo turns the fryer down. There's always one more. He'll give it until half past.
+03 SU.LA Someone's left a glove in machine six. Left hand. Sunny goes and gets this morning's glove, left hand. He puts them side by side. Well, somebody's in trouble.
+04 T.QY The harbour smells of tar, and salt, and just a trace of vinegar.
+05 HA.T2 They've made it up to bed. It took two goes, and a rest on the landing.
+06 NK.BY Nkechi has a wash. The water goes blue, and then yellow, and then red, and then just water. She keeps the white on her fingers till last.
+07 TO.T4 Four lines. Tove reads them over. She puts them face down on the arm of the chair, and gives them a pat, as if they might get up.
+08 T.SQ The puddles have got a skin on. The satsuma's gone. The sandwich has gone. There's a pumpkin.
+09 CO.VI It's about how you'd never see a wobble if somebody's already fixed it. So you'd walk round all day saying what a solid sort of world it is. Constance puts down her pen.
+10 CO.VI She looks round the kitchen. The tap doesn't drip. The door shuts. Somebody put in that shelf. She's never once thought about that shelf.
+11 T.T1 Everyone at number one's asleep. The clocks are doing it by themselves.
+12 GI.RS "Good evening," says Gideon to the clean window. "Good evening. Evening. Hello."
+13 PE.HW Percy's having ten minutes on the bed with his shoes on. He's told himself it's ten minutes. He's told her as well.
+14 JU.FH There's a bell from room four, and one from room nine, and then one from room four again. June goes down the corridor like somebody playing scales.
+15 T.RV The river's covered the slip up to the fourth stone. It'll be up to the wall by one. It'll have a look over. It always does.
+16 MA.T3 Mabel's in bed. She waits for her back to start. She goes on waiting. She's a bit put out.
+17 FX.QY The fox drinks from the puddle by the bollard. It's got a moon in it. It breaks up and comes back together, and she drinks from it again.
+18 T.T2 Nobody's told number two, but tonight's going to be the night that she goes five hours. They'll wake up at three in a panic, and find that it's only happiness.
+19 IN.T2 Right, thinks Ines. Let's see how long I can hold my breath, sort of thing, but with sleep.
+20 SU.LA Sunny looks at the noticeboard, under the card with the small S. Somebody's pinned up another. It isn't his. It says: "Please write one about the lost gloves."
+21 SU.LA He sits down on the bench. There's a pen in his hand. He hadn't put it there.
+22 T.BS At the depot there's an owl in the dark, with a paper medal on.
+23 T.AL Frost on the bean poles. Frost on the water butt. The scarecrow has got his collar turned up. No. Somebody's turned it up for him.
+24 LE.CF "One more?" says Leo to the man with the tea. "I've got a home to go to," says the man. He stands up. "I'd forgotten," he says. "It's my brother's birthday. I might ring him."
+25 T.CF He's left the right money, and on top of the right money there's a satsuma.
+26 T.CH The bats are going out as the pigeons are coming in. They meet on the ledge. It's like the night shift at anywhere.
+27 WA.FH Walter turns over. There's something pinned to him. He puts his hand on it, and goes back down.
+28 NK.BY Nkechi lies down. She's got her eyes open. Here we go, she thinks. She waits to be awake.
+29 T.BY In the moonlight you can see that it's still wet, all of it, the hill and the quay and the thirty-two windows. It'll want a night.
+30 NK.BY That's her gone. It took a minute and a half. She'd never have believed it.
+31 LE.CF Leo turns the sign to Closed. He waits, looking at the door. Nobody's running. He's nearly disappointed.
+32 T.LB A book falls over in Travel. They get like that at night.
+33 RO.T1 Roz wakes, with her heart going, and she listens. There's nothing. It was only the quiet. She'd not had it in for a while.
+34 RO.T1 She sets the alarm for one minute to twelve. Then she lies there, and thinks how stupid that is, on a work night, and she leaves it set.
+35 PE.HW Ten minutes. Percy sits up. It's twenty-two minutes later, and there's somebody's hand on his shoulder, or he'd thought there was. He looks at the clock. He says thank you.
+36 T.RV The moon's getting up over the top of the town, and all the shadows are pulling in their feet.
+37 GI.RS Gideon looks for something for the show that's got neither flute in it nor regret. It narrows things down.
+38 T.TR Four lights on the Row. One of them's only the one that flickers.
+39 T.TR It's on. It's been on for a whole minute. You don't like to say anything.
+40 T.TR No. There it goes.
+41 CO.VI Constance is having a bath. She's got the window open and the light off, and she can see the clock from in here, and it can't see her, because it's a clock.
+42 LE.CF He'd forgotten how much of a chip shop there is, once you start to clean it. He gets down to the second layer. It's 2011.
+43 JU.FH It's June's break. She unwraps her sandwich. She sits. She looks at both halves. She takes a bite, and then she takes another one, and nobody rings.
+44 T.FH In rooms one to twelve, twelve people are listening to a nurse eat a sandwich, and not ringing.
+45 T.SQ The big lamp by the bank buzzes a bit, on G.
+46 SU.LA "Two left hands," writes Sunny. "They wouldn't be any good at clapping. / They might hold on."
+47 FI.T2 In his sleep Fitz says, "Righty tighty." Hana, in hers, says, "Mm."
+48 T.QC There's a letter propped on the teapot, facing the door, waiting to be let at them.
+49 T.HW In the dark shop there's a sign lying on the counter, face up, with a line crossed out. BACK, it says.
+50 OD.QC Forty years, thinks Odile. She does the sum. Twenty crossings a day. It comes to one and a half times round the world, and home every night for tea.
+51 T.RV Something big and slow turns over in the deep part, under the moon, and doesn't say what it was.
+52 PE.HW Percy cuts four slices of fruit cake and wraps them in foil. He puts in the crossword, for if the conversation flags.
+53 IM.BK Two and a half hours to go. Imre's dreaming about being late for something enormous. He runs and runs, and he gets there, and they've waited.
+54 T.CF Pan, pan, pan, tray. You can follow it from the street. Then there's a bit of singing, then somebody upstairs bangs on the floor, then there's a bit more, but quieter.
+55 HR.FL The heron's back on the far bank, standing on the other leg. I've decided it means something.
+56 TO.T4 Tove puts the terrible little book in her bag for the morning. She's found out what she's going to call it. She's going to tell him it's overdue.
+57 T.VI The lamp in the vicarage window's on for the night. She's decided. It'll cost her about what a biscuit does.
+58 GI.RS The needle goes down on nothing, just to hear what it does. It makes a small, clean hush, like a street after snow.
+59 T.SQ There's a cloud going over the moon, and all of Quillet goes down to a whisper, and comes up again.

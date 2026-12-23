@@ -1,0 +1,60 @@
+00 T.CH Eleven o'clock. The library opens. The pub doesn't, but it's thinking about it.
+01 LE.CF There's one new message. "Your reference has been received." Leo reads that part four times. It was sent at 1:12 this morning.
+02 LE.CF! "Following your reference we'd like to offer you an interview." There's an attachment. "If I were on the floor and frightened," June has written, "he is who I'd want to see come round the door." Leo closes the laptop and goes and stands in the shower with it running.
+03 LE.CF "What's the matter with you?" says his aunt through the door. "Nothing," says Leo. "Soap."
+04 T.LB There are three people waiting for the library to open, and one who's waiting for it to be open so that he can be asked to leave.
+05 HA.SQ Hana pushes the pram across the square. She's got lipstick on, and two matching socks, and so has the pram's occupant. Only the socks.
+06 BE.T1 Bea puts the magnifying glass in her coat. "I'm going out to ask people things," she says. "Be back by one," says Roz. "And be nice about it."
+07 PE.QY Percy's sitting on the bench on the quay beside a cassette player. It's got twelve ninety-nine on it still. He's on one end of the bench. It's on the other.
+08 T.QY "Low water, five forty-one," says the bench. The two men who are watching the third man fish take their hats off, and they couldn't tell you why.
+09 OD.FE It comes over the water to the ferry, thin and clear. Odile stops with a rope in her hand. She'd know that voice. They all would. It used to put this whole town to bed.
+10 OD.FE Odile looks at her boots till it finishes, and then rings the ferry's bell, once. Percy lifts a hand.
+11 IM.BK Imre's got a sold-out shop, a closed sign in his hand, and one roll on a saucer. He's not turning the sign.
+12 WA.FH Draft eight's back to being draft one. Walter's come round to it. It only needed the other six to lean on.
+13 T.TR Somebody's left a pumpkin outside each door on the Row. That's somebody else. There are more than sixteen people in this town, and I can't keep up.
+14 HA.BK The bell goes on the bakery door. In comes a tired woman with a pram, and she doesn't look at the shelves. She looks at the card in the window, and then at him.
+15 IM.BK "Óra," says Imre. He isn't asking. "Hour," says Hana. "The nib had run dry, but you could see where she'd pressed."
+16 IM.BK Imre picks up the saucer from beside the door, and holds it out in both hands, like something with a handle on each side.
+17 HA.BK Hana bites into it and stops chewing. She's got sugar on her lipstick. "Oh," she says. "Oh, she meant it."
+18 HA.BK "Did you use to do this?" says Imre. "Reading?" "I still do," says Hana. She hears herself say it.
+19 IN.BK In the pram, Ines gets a poppy seed on her lip. She thinks it over. She puts out her tongue, and the world is larger by one poppy seed.
+20 T.RV The river's nearly up to its Sunday best. An hour to go, and the moored boats are standing up straight.
+21 CO.VI Constance hangs up her surplice and says, to the coat hook, "Who does joinery in the MIDDLE of the NIGHT?"
+22 MA.SQ Mabel stops the vicar's warden, a passing cyclist and a boy with a kite. Tens? Elevens? What were you doing last night? The boy says he was asleep. Can he prove it?
+23 LE.TR Leo runs up Tanner's Row for no reason, and then back down, for the same one.
+24 NK.BY There's a river on Nkechi's board now, and it's going the wrong way, and she's letting it.
+25 TO.LB "Have you got anything on cats?" asks a girl with a magnifying glass. "What about them?" says Tove. "Movements," says Bea.
+26 BE.LB Bea's drawing a map. X is where he was last seen. Y is home. In between there's a boatyard, with a shed, which has got a green roof.
+27 T.LB Section 599 is mammals. Section 363 is police work. She's taken one from each.
+28 GI.RS Gideon sleeps on. There's a stripe of sun on the wall, going along the tickets, one song at a time.
+29 SU.LA Sunny's put a sign up: BACK SOON. It's the second time this weekend, but only he knows that.
+30 IM.BK Imre takes the card out of the window. He doesn't need it read now. There's a clean square on the glass where it was.
+31 SU.LB Sunny gets as far as the library steps, with his hand in his apron pocket. He reads the opening hours twice. He goes for a walk round the block to prepare.
+32 HA.QY Hana walks home the long way, by the river, with the pram, thinking about work. It's not a bad feeling. It's like finding there's another room in the house.
+33 T.SQ The two stalls have packed up. All that's left of the market is a cabbage leaf and a sense of having been robbed on both sides.
+34 RO.T1 Roz has a bath in the daytime, with the radio on, like a duchess.
+35 BE.BY Bea stands in the boatyard and looks up. Green roof. Tarred ridge. "Aha," she says. She's been wanting to say it since she was six.
+36 BE.BY On the ground beneath the gutter there's a chip. She puts it in an envelope.
+37 NK.BY "Did you see anyone on that roof last night?" calls up a girl from the yard. "I was out," says Nkechi, and then, "I mean, I was asleep." The girl writes both down.
+38 PE.QY "Mind if I sit?" says someone. Percy moves the cassette player on to his knee.
+39 T.QY They listen to the tides for a Tuesday in 1991, two old men and a machine. "Excuse me," says the machine. "She always did that," says the other man.
+40 OD.FE Odile takes nine over for the half past eleven, late, because of a dog who'd wanted to think about it.
+41 WA.FH Walter addresses the envelope. He does it in the capitals he'd have liked to be sent. Then he sees that he hasn't got a stamp, and then he sees what he'll have to do.
+42 T.FH "Somebody'd have to walk me down there," says Walter to the girl with the tea. "Leo comes at quarter to four," she says. "He'll take you to the moon, Leo."
+43 FI.T2 With Hana out, Fitz gets up off the floor. It's a two-stage process, and there's a chair involved.
+44 T.CH The church is empty again. The lectern's standing in a bit of red from the south window, not wobbling, at no one.
+45 CO.HL Constance looks in at the hall, where somebody ought to be setting out chairs. No one is, so she does it.
+46 IN.QY Ines, asleep in the pram with her mouth open, crosses an entire square, a bridge over a drain, and the shadow of a gull.
+47 T.QY The third man's caught something. There's uproar. It's a boot. It's returned to the wild.
+48 MA.LA "Shut," says Mabel, outside the laundrette. "On a Sunday. With people's smalls in there." She writes him down as well.
+49 LE.CF Leo cleans his football boots. He does both of them, and the bit underneath. He'll be in goal by one o'clock, and by five past he'll be filthy, and he does the laces as well.
+50 GI.RS Upstairs from a shop that'll be back at some point, Gideon smiles at something, in his sleep, with his mouth open.
+51 SU.LB Sunny's second lap of the block. A man who's locking his bike nods at him as if to a fellow runner.
+52 T.BK The bakery smells of soap and hot iron. Imre's put the chairs up. There's one that he takes down again and puts in the window.
+53 IM.BK He sits down in it and looks out at the road. He isn't doing anything. It's just that it runs in the family.
+54 T.TR Roast chicken, number seven. Roast lamb, number twelve. Toast, number two.
+55 HR.RV The heron takes off. It's an amazing amount of heron, once it's all out.
+56 HR.FL The heron lands on the other bank and folds itself away, a bit at a time, like a tripod.
+57 RO.T1 Roz gets her uniform on. The badge says HERE TO HELP. Bea's put a sticker over the first E, so it says H RE TO HELP. She's never been able to bring herself to fix it.
+58 TO.LB Tove's put a book on the front table, face out, on the good stand. Why I Am Not a Christian. RECENTLY RETURNED, says the card.
+59 T.RV Everything that floats in Quillet is as high as it's likely to get today, and seems pleased about it.

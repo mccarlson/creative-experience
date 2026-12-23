@@ -1,0 +1,60 @@
+00 T.CH The tower clock strikes twelve, four seconds late, and Saturday is over. Nobody in Quillet has been asked if they were finished with it.
+01 GI.RS Gideon Falk leans into the microphone above the hardware shop. "This is The Small Hours," he says, "for anyone who's there." He always leaves a gap after that.
+02 LE.CF Leo turns the chip shop sign to Closed, then turns it back for a man running, then closes it again behind him with one last cod.
+03 RO.BS Roz takes the night bus round the square with four passengers, two of them asleep on each other and not acquainted.
+04 T.RV The tide is still coming in. It has about an hour of arriving left in it, and is in no doubt about its welcome.
+05 CO.VI Reverend Constance Oyelaran has written the word "Patience" at the top of a page and has been looking at it since ten to eleven.
+06 SU.LA In the laundrette, Sunny Rao mops around the feet of a student who has been told she can stay until her jeans are dry.
+07 BE.T1 Bea Castellan, who is eleven and officially asleep, listens for a cat.
+08 OD.QC Odile Marsh lies in the quay cottage with her eyes open, hearing the ferry cable tick against its post. Forty years, and it still can't keep time.
+09 HA+FI.T2 "Is she asleep?" whispers Fitz. "She was," says Hana.
+10 IN.T2 Ines Doyle, seven weeks old, has discovered that the ceiling has a corner. She had assumed it simply went on.
+11 T.SQ The statue in the square has lost most of its inscription to weather. What's left reads WHO DID SO MUCH FOR, and then lichen.
+12 JU.FH June Abara starts her midnight round at Fennel House in the soft shoes, the ones that make her sound like a rumour.
+13 WA.FH Walter Pym, ninety-one, hears June coming and shuts his eyes, so she can have the satisfaction of finding him asleep.
+14 NK.BY In the loft over the boatyard, Nkechi Bloom is cleaning brushes that are already clean.
+15 TO.T4 Tove Lindqvist threads a needle with linen thread on the first try and looks round for someone to tell.
+16 GI.RS "That was a long one," says Gideon on the air, of a short song. He has started trying to catch people out, to see if they're listening.
+17 FX.AL A fox comes through the gap by the compost bins, checks the allotments row by row, and finds everything as disappointing as she left it.
+18 PE.HW Percy Vane lays out what he needs for the tower on his shop counter: torch, oil can, rag, flask. Then a second cup. Then he puts the second cup back.
+19 LE.CF Leo scrapes the fryer. Somewhere below the fourth layer it's the 1990s.
+20 MA.T3 Mabel Achterberg is awake because of her back. She'd like it noted that she's not awake because of anything else.
+21 IM.BK Imre Halasz sleeps above the bakery with one floury hand outside the blanket, and dreams of being late for something enormous.
+22 RO.BS The two strangers on Roz's bus wake up, look at each other with real horror, and apologise at the same time.
+23 T.SQ It is a clear night, cold enough to sharpen the edges of the roofs. The full moon has the square to itself.
+24 CO.VI Constance writes: "What do we mean by patience?" She crosses out "we".
+25 HA.T2 Hana walks the hall with Ines, eleven steps up and eleven back. She's done the sum. By now they'd be in the next county.
+26 OD.QC Odile thinks about the letter in the kitchen drawer. The letter, being a letter, doesn't think about her.
+27 GI.RS Gideon reads out the weather for Quillet: clear, then fog by dawn, a shower after lunch, then clear again. "Something for everyone," he says, to no one.
+28 SU.LA The student's jeans are dry. Sunny finds her a paper bag to carry them in and won't hear about the bag.
+29 WA.FH Walter counts the letterboxes on Tanner's Row in his head, odd side first. Thirty-eight years a postman. Number eleven always bit.
+30 PE.CH Percy unlocks the tower door and says "Only me" to the dark, as he has done every time since there stopped being anyone to correct him.
+31 T.CH There are a hundred and four steps up the church tower. Percy says a hundred and three. He doesn't count the one that hurts.
+32 JU.FH June straightens a blanket, a glass, a pair of slippers. The slippers turn out to be on the wrong feet of the bed, so to speak.
+33 BE.T1 Bea opens her window three fingers wide and rattles the biscuit tin at the night. She's done it every night since Thursday.
+34 T.BY Somewhere among the upturned boats, a cat hears a biscuit tin and is unfortunately not in a position to respond.
+35 NK.BY Nkechi has not slept properly for a year. She's read that you should get up and do something dull, but nothing she does ever comes out dull.
+36 TO.T4 Tove sews through the last fold of paper but two. On the table is a small book with no name on it yet.
+37 LE.CF Leo wraps the unsold haddock in paper. He'll eat it on the quay; his aunt says the flat has absorbed enough.
+38 T.RV A plank goes by on the tide, heading inland, with the air of having been sent for.
+39 RO.BS Roz lets off her last two passengers together. They live in opposite directions. They both go left.
+40 OD.QC Odile gives up on sleep and puts the kettle on, which is how she's always given up on things: temporarily, and with a biscuit.
+41 GI.RS Gideon has an email in his drafts folder that begins "It's been a privilege". He opens it, changes "a" to "a real", and closes it.
+42 FI.T2 Fitz reads the baby the back of a boiler manual in a low voice. She seems to respect it.
+43 MA.T3 "Garlic goes in before November," Mabel tells her ceiling. "And bed nine not even dug." The ceiling takes it badly.
+44 T.TR One streetlight on Tanner's Row has flickered since spring. The council has it down as "intermittent". The moths have it down as "exciting".
+45 JU.FH June unwraps her sandwich at the nurses' station, stands to eat it, and is called away after one bite. It is always one bite.
+46 CO.VI Constance looks up patience in the big dictionary, finds it comes from the word for suffering, and shuts the dictionary quite quickly.
+47 PE.CH Halfway up the tower, Percy sits on the window ledge that's exactly the right height for sitting on. Someone built it that way in 1712, and he'd have liked to shake their hand.
+48 HR.FL On the far bank, the heron is standing on one leg. It isn't resting. It isn't doing anything. It would prefer you not to make something of it.
+49 IM.BK Above the bakery an alarm clock ticks towards half past one. Imre turns over, away from it, like a man avoiding a neighbour.
+50 LE.CF Leo refreshes his inbox. There's nothing about the paramedic course. There wouldn't be, at ten to one on a Sunday morning, and he refreshes it again.
+51 GI.RS "If you're listening," says Gideon, "flash your lights." From his window he can see most of Quillet. He gives it a whole verse.
+52 T.SQ Lights in Quillet at eight minutes to one: fourteen. Flashing: the one on Tanner's Row, which doesn't count, and which he counts.
+53 RO.BS Roz flashes her headlights at the radio station. She's behind the library at the time, but it's the thought.
+54 SU.LA Sunny finds one small sock in the drum of machine six and holds it up to the light like a jeweller.
+55 WA.FH Walter hears the bus change gear on the hill and knows it's Roz driving. She's the only one who does it kindly.
+56 BE.T1 "Admiral," says Bea out of the window, not loudly, in case he's sleeping.
+57 ME.SQ I should say: this is the night the clocks go back. At two it'll be one again. Hardly anybody has made plans.
+58 NK.BY Nkechi writes tomorrow's date on a scrap of wood to test a brush, and looks at it, and remembers what day it is. She paints over it.
+59 T.RV The river is nearly as full as it's going to get. The boats at the quay have risen up to look over the wall.
