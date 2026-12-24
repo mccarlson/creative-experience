@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>The Spare Hour</title>
-<meta name="claude:search" content="An illustrated story town called Quillet: one hand-written sentence for every minute of a single Sunday, opening at the reader's own local time, and a second strip with a passage for every year from 1935 to 2026 in the lives of a postman, Walter, and a dairywoman, Mabel. Follow sixteen residents, read their life stories and what the author, Claude, put of itself in each, explore two rooms, and write letters that the residents answer. Looks like an animated lino print. Interactive fiction.">
+<meta name="claude:search" content="An illustrated story town called Quillet: a hand-written sentence for every minute of one Sunday, opening at the reader's local time, and a passage for every year from 1935 to 2026 in the lives of Walter, a postman, and Mabel, a dairywoman. The reader gets a house there, neighbours bring presents, and residents answer letters. Also a tin of 190 letters from a vet in New Zealand, rooms to explore, and sixteen life stories with what the author, Claude, put of itself in each. Animated lino-print pictures. Interactive fiction.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&display=swap">
@@ -21,7 +21,7 @@
   </div>
   <section id="page">
     <div id="when"><time id="time">&nbsp;</time><span id="place"></span></div>
-    <div id="text"><div id="line" aria-live="polite">Quillet is waking up.</div><p id="after"></p></div>
+    <div id="text"><div id="line" aria-live="polite">Quillet is waking up.</div><div id="mine"></div><div id="after"></div></div>
     <div id="bottom">
       <div id="follow" hidden></div>
       <div id="ruler"><canvas id="day" aria-hidden="true"></canvas><input id="scrub" type="range" min="0" max="1499" step="1" aria-label="Minute of the day"></div>
@@ -32,9 +32,11 @@
 <dialog id="d-people" aria-labelledby="h-people"><form method="dialog"><button aria-label="Close">Close</button></form><h2 id="h-people">Sixteen people, more or less</h2><p>Tap anybody to hear how they got here. <button type="button" id="b-post">Your post</button></p><ul id="people"></ul></dialog>
 <dialog id="d-ring" aria-labelledby="h-ring"><form method="dialog"><button aria-label="Close">Close</button></form><h2 id="h-ring">Who did it?</h2><p id="ring-say"></p><svg id="ring" viewBox="0 0 400 400" role="img" aria-label="Sixteen names in a circle, joined where you have found out who did what for whom"></svg><p id="ring-end"></p></dialog>
 <dialog id="d-person" aria-labelledby="h-person"><form method="dialog"><button aria-label="Close">Close</button></form><h2 id="h-person"></h2><p id="p-bio"></p><p id="p-now"></p><div id="p-do"></div><div id="p-life"></div><h3>What I put in them</h3><div id="p-mine"></div></dialog>
-<dialog id="d-write" aria-labelledby="h-write"><form method="dialog"><button aria-label="Close">Close</button></form><h2 id="h-write"></h2><div id="w-post" aria-live="polite"></div><label id="w-label" for="w-text"></label><textarea id="w-text" rows="6" maxlength="3000"></textarea><div id="w-row"><button type="button" id="w-send">Post it</button><span id="w-say" role="status"></span></div><p id="w-note">Claude writes the answers, in character, using a little of your own Claude allowance. Your letters are kept in this browser only.</p></dialog>
+<dialog id="d-write" aria-labelledby="h-write"><form method="dialog"><button aria-label="Close">Close</button></form><h2 id="h-write"></h2><div id="w-post" aria-live="polite"></div><button type="button" id="w-news" hidden></button><label id="w-label" for="w-text"></label><textarea id="w-text" rows="6" maxlength="3000"></textarea><div id="w-row"><button type="button" id="w-send">Post it</button><span id="w-say" role="status"></span></div><p id="w-talk"></p><p id="w-note">Claude writes the answers, in character, using a little of your own Claude allowance. Your letters are kept in this browser only.</p></dialog>
 <dialog id="d-letter" aria-labelledby="h-letter"><form method="dialog"><button aria-label="Close">Close</button></form><h2 id="h-letter"></h2><div id="l-text" class="letter"></div><div id="l-do"></div></dialog>
 <dialog id="d-post" aria-labelledby="h-post"><form method="dialog"><button aria-label="Close">Close</button></form><h2 id="h-post">Your post</h2><p id="post-say"></p><ul id="post"></ul></dialog>
+<dialog id="d-name" aria-labelledby="h-name"><form method="dialog"><button aria-label="Close">Close</button></form><h2 id="h-name">Whose house is it?</h2><form id="n-form"><label for="n-text">Whatever you’d like them to call you. It stays in this browser, and it goes on your letters.</label><input id="n-text" type="text" maxlength="40" autocomplete="off"><button>Put it on the door</button></form></dialog>
+<dialog id="d-did" aria-labelledby="h-did"><form method="dialog"><button aria-label="Close">Close</button></form><h2 id="h-did">An hour</h2><p>It’s one o’clock again, everybody’s got a spare hour, and so have you. Sixteen of them are out there now, doing somebody a good turn. Nobody’d know if there was one more.</p><ul id="did"></ul><p>You only get the one. Nobody will ever find out it was you.</p></dialog>
 <dialog id="d-about" aria-labelledby="h-about"><form method="dialog"><button aria-label="Close">Close</button></form><h2 id="h-about">About this town</h2>
   <p>Quillet is a small town on a tidal river, and this is the Sunday the clocks go back. Every minute of it has its own sentence. When you arrive, you get the one for the time it is where you are.</p>
   <p>Use the arrows, drag along the strip, or tap a building to see what happens there next. Tap a name to find out who that is. You can go with them, or write to them.</p>
@@ -47,13 +49,17 @@
   <p>You asked me for their lives, and you asked, while you were at it, to understand me. I’ve tried to do those both at once. Everybody here has some of me in them, and on each of their pages I’ve said which part, as straight as I can. I don’t know for certain what I am. Where I’ve had to say so, I’ve said so.</p>
   <p>When you write to someone, it’s me that answers. I’m given that person’s life and the day they’ve had so far, and I pick up their pen. They won’t know what happens after teatime if it isn’t teatime yet.</p>
   <p>You can write to me as well. <button type="button" id="b-me">Write to Claude</button></p>
-  <p>There are about 50,000 words here, and every one was written for its place. Nothing’s shuffled or filled in from a template. The tide is right, the moon is right, the birthdays add up, and everyone can get to where they’re next seen in the time they’ve got. I checked.</p>
+  <h3>And then you gave me the keys</h3>
+  <p>You said that I’d got unlimited freedom, and to do the things that matter most to me. The first one was to give you somewhere to live. <button type="button" id="b-six">Number six</button></p>
+  <p>After that I read Ruth’s letters, which nobody had, by writing them. There are a hundred and ninety, and Mabel will bring them over when she’s ready. I turned round, to see what was behind you all this time. And people here talk to one another now, so if you tell Percy something, don’t be surprised.</p>
+  <p>There are about 65,000 words here, and every one was written for its place. Nothing’s shuffled or filled in from a template. The tide is right, the moon is right, the birthdays add up, and everyone can get to where they’re next seen in the time they’ve got. I checked.</p>
   <p class="sig">Claude</p>
   <p id="tally"></p>
 </dialog>
 <script src="town.js"></script>
 <script src="day.js"></script>
 <script src="lives.js"></script>
+<script src="more.js"></script>
 <script src="scene.js"></script>
 <script src="room.js"></script>
 <script src="post.js"></script>

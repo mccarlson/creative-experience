@@ -50,7 +50,7 @@
 
   // Where people are drawn when they are out, and whether a place has a roof.
   const SPOT = {
-    CH: [508, 296], VI: [668, 330], FH: [838, 432], AL: [300, 436], LN: [206, 468], PI: [120, 540], T1: [272, 561], T2: [330, 561], T3: [388, 561], T4: [446, 561], TR: [540, 566],
+    CH: [508, 296], VI: [668, 330], FH: [838, 432], AL: [300, 436], LN: [206, 468], PI: [120, 540], T1: [272, 561], T2: [330, 561], T3: [388, 561], T4: [446, 561], T6: [562, 561], TR: [540, 566],
     LB: [742, 566], HL: [872, 576], HW: [206, 668], RS: [206, 600], BK: [334, 668], SQ: [452, 684], LA: [608, 668], CF: [724, 668], BS: [560, 694],
     BY: [150, 762], QY: [388, 764], QC: [856, 764], FE: [620, 800], RV: [300, 850], FL: [700, 930]
   };
@@ -150,7 +150,7 @@
     tree(g, x, y, s, f) { if (this.Y) { const m = this.Y.m; if (this.has('snow') || m < 3 || m > 11) f = this.has('snow') ? '#dfe6e2' : '#7a6a58'; else if (m < 9) f = m < 5 ? '#9ab85a' : '#5f8a44'; } this.rect(g, x - 1.5 * s, y - 8 * s, 3 * s, 9 * s, this.col('#4a3a30')); g.fillStyle = this.col(f); g.beginPath(); g.ellipse(x, y - 18 * s, 9 * s, 13 * s, 0, 0, 7); g.fill(); g.fillStyle = this.col('#fff0c8', .3); for (let i = 0; i < 4; i++) g.fillRect(x - 6 * s + i * 2 * s, y - 26 * s + i * 5 * s, 5 * s, 1.4); }
 
     // everything that only changes with the minute
-    paint(e, st) {
+    paint(e, st) { this.e0 = e;
       const c = clock(e), g = this.bg, L = this.L, R = this.R, W = R - L, Y = this.Y, yr = this.yr; this.li = lightAt(c); this.dk = dark(c); if (this.has('eclipse')) { const n = lightAt(1050); for (const k of ['top', 'foot', 'tint', 'water']) this.li[k] = mix(this.li[k], n[k], .8); this.dk = .6; } this.lamps = [];
       const col = (h, a) => this.col(h, a), li = this.li, dk = this.dk, T = this.T;
       g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, g.canvas.width, g.canvas.height); this.use(g);
@@ -197,7 +197,7 @@
       // Tanner's Row: numbers one to eight
       this.rect(g, 236, 556, 480, 9, col('#a89a82'));
       ['#c9825c', '#d8b27c', '#b86a52', '#c7b59a', '#cf9a63', '#b87a68', '#d3bd90', '#c4785a'].forEach((w, i) => { const x = 246 + i * 58; this.house(g, { x, b: 558, w: 56, h: 56, wall: w, roof: i % 2 ? '#5b5a60' : '#7a3f34', r: 20, chim: .75, door: [.28, ['#3f7f7a', '#d9a13b', '#3f5a86', '#6f7a80', '#8a3f3f', '#4f7a4a', '#d2693c', '#53466f'][i]] });
-        const p = 'T' + (i + 1), h = i < 4; this.win(g, x + 30, 510 - 2, 14, 15, h ? inn(p) : st.town(i * 3)); this.win(g, x + 9, 508, 12, 15, h ? inn(p, 1) : st.town(i * 3 + 1)); this.win(g, x + 32, 534, 15, 15, h ? inn(p, 2) : st.town(i * 3 + 2)); if (!Y && c >= 673) this.dot(g, x + 27, 555, 4, '#ef7f2c'); if (yr > 1952 + i * 2 && yr < 2013) { g.strokeStyle = col('#2b2a30'); g.lineWidth = 1.3; g.beginPath(); g.moveTo(x + 47, 484); g.lineTo(x + 47, 456); g.moveTo(x + 38, 459); g.lineTo(x + 56, 459); g.moveTo(x + 41, 465); g.lineTo(x + 53, 465); g.stroke(); } });
+        const p = 'T' + (i + 1), h = i < 4; this.win(g, x + 30, 510 - 2, 14, 15, h ? inn(p) : st.town(i * 3)); this.win(g, x + 9, 508, 12, 15, h ? inn(p, 1) : st.town(i * 3 + 1)); this.win(g, x + 32, 534, 15, 15, h ? inn(p, 2) : st.town(i * 3 + 2)); if (!Y && st.six && i === 5) { for (const [a, d, w, k] of [[30, 508, 14, 15], [9, 508, 12, 15], [32, 534, 15, 15]]) this.win(g, x + a, d, w, k, this.dk > .2, 1.4); this.dot(g, x + 14, 526, 3.2, '#ff9a3d'); } if (!Y && c >= 673) this.dot(g, x + 27, 555, 4, '#ef7f2c'); if (yr > 1952 + i * 2 && yr < 2013) { g.strokeStyle = col('#2b2a30'); g.lineWidth = 1.3; g.beginPath(); g.moveTo(x + 47, 484); g.lineTo(x + 47, 456); g.moveTo(x + 38, 459); g.lineTo(x + 56, 459); g.moveTo(x + 41, 465); g.lineTo(x + 53, 465); g.stroke(); } });
       if (yr > 1945) this.gate(g, 404, 562, yr);
       if (this.has('bunting')) for (let i = 0; i < 34; i++) { const x = 244 + i * 14, y = 520 + Math.sin(i * .9) * 4; this.poly(g, [[x, y], [x + 11, y], [x + 5.5, y + 12]], col(['#c93f4a', '#f3ead6', '#3f6a9a'][i % 3])); }
       this.lampAt(g, 722, 558, false); this.flick = [722, 526];
@@ -330,7 +330,7 @@
       const n = this.Y.place === 'FE' ? 0 : this.Y.cow; for (let i = 0; i < n; i++) this.cow(g, 92 + (i * 37) % 96 + 6 * rnd(i), 524 + Math.floor(i * 37 / 96) * 6.4 + 4 * rnd(i + 5), i, .5);
     }
     gate(g, x, y, yr) { const c = this.col(yr < 1975 ? '#f1ead6' : '#a89c84'); g.fillStyle = c; g.fillRect(x - 11, y - 17, 3, 18); g.fillRect(x + 9, y - 17, 3, 18); for (let i = 0; i < 4; i++) g.fillRect(x - 9, y - 14 + i * 4, 19, 1.5); g.strokeStyle = c; g.lineWidth = 1.4; g.beginPath(); g.moveTo(x - 8, y - 1); g.lineTo(x + 9, y - 14); g.stroke(); g.fillStyle = this.col('#7d7466'); g.fillRect(x - 58, y - 9, 47, 9); g.fillRect(x + 12, y - 9, 30, 9); if (yr >= 1963 && this.has('frost') || this.has('snow')) { g.fillStyle = '#fbf7ea'; g.fillRect(x + 8, y - 22, 5, 5); } }
-    box(g, x, y) { this.rect(g, x - 8, y - 38, 16, 38, this.col('#c2342f')); this.rect(g, x - 9, y - 41, 18, 4, this.col('#a52a28')); this.rect(g, x - 5.5, y - 32, 11, 25, this.dk > .3 && !this.has('black') ? '#ffe3a0' : this.col('#b9cfc6')); g.fillStyle = this.col('#c2342f'); for (let i = 1; i < 5; i++) g.fillRect(x - 6, y - 32 + i * 5, 12, 1.2); g.fillRect(x - .6, y - 32, 1.2, 25); if (this.yr > 2009) { g.strokeStyle = this.col('#5f9a4a'); g.lineWidth = 1.6; g.beginPath(); for (const a of [-5, -2, 2, 5]) { g.moveTo(x, y - 8); g.quadraticCurveTo(x + a, y - 20, x + a * 1.1, y - 15 - Math.abs(4 - a)); } g.stroke(); } }
+    box(g, x, y) { this.rect(g, x - 8, y - 38, 16, 38, this.col('#c2342f')); this.rect(g, x - 9, y - 41, 18, 4, this.col('#a52a28')); this.rect(g, x - 5.5, y - 32, 11, 25, this.dk > .3 && !this.has('black') && (this.Y ? this.yr < 2009 : this.e0 >= 1329) ? '#ffe3a0' : this.col('#b9cfc6')); g.fillStyle = this.col('#c2342f'); for (let i = 1; i < 5; i++) g.fillRect(x - 6, y - 32 + i * 5, 12, 1.2); g.fillRect(x - .6, y - 32, 1.2, 25); if (this.yr > 2009) { g.strokeStyle = this.col('#5f9a4a'); g.lineWidth = 1.6; g.beginPath(); for (const a of [-5, -2, 2, 5]) { g.moveTo(x, y - 8); g.quadraticCurveTo(x + a, y - 20, x + a * 1.1, y - 15 - Math.abs(4 - a)); } g.stroke(); } }
     // the rest of the town: nobody I named, going about
     folk(g, c, tt, dk) {
       const day = this.has('alone') ? 0 : this.has('black') && c > 1100 || this.has('black') && c < 420 || this.has('flood') ? .15 : clamp(Math.min(ramp(c, 400, 600), 1 - ramp(c, 1090, 1330))) * (this.Y ? .8 : 1) * (!this.Y && c > 849 && c < 890 ? .3 : 1), n = Math.round(day * 17);
